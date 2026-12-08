@@ -1,0 +1,15 @@
+OpenCensor
+Copyright 2026 OpenCensor Contributors
+
+This product includes software and pre-trained machine learning models
+developed by third parties. See THIRD_PARTY_NOTICES.md for full attribution,
+checksums, and license details:
+
+- CenterFace (`centerface.onnx`) — MIT License (Star-Clouds/CenterFace)
+- YuNet (`face_detection_yunet_2026may.onnx`) — MIT License, Copyright (c) 2020 Shiqi Yu (opencv/opencv_zoo)
+- MagicTouch (`magic_touch.tflite`) — Apache License 2.0 (Google MediaPipe Interactive Segmenter)
+- ONNX Runtime Android — MIT License (Microsoft Corporation)
+- OpenCV Android — Apache License 2.0 (OpenCV Team)
+- TensorFlow Lite — Apache License 2.0 (Google LLC)
+- AndroidX / Jetpack Compose / Media3 — Apache License 2.0 (The Android Open Source Project)
+- Kotlin / kotlinx.* — Apache License 2.0 (JetBrains s.r.o.)

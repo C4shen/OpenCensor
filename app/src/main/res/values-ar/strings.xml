@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App & General -->
+    <string name="app_name">OpenCensor</string>
+    <string name="cancel">إلغاء</string>
+    <string name="save">حفظ</string>
+    <string name="done">تم</string>
+    <string name="share">مشاركة</string>
+    <string name="undo">تراجع</string>
+    <string name="redo">إعادة</string>
+    <string name="delete">حذف</string>
+
+    <!-- Navigation & Pages -->
+    <string name="nav_back">رجوع</string>
+    <string name="reset_zoom">إعادة</string>
+
+    <!-- Landing & Tutorial Page -->
+    <string name="landing_tutorial_heading">طريقة الاستخدام</string>
+    <string name="landing_step_1_title">فتح ملف</string>
+    <string name="landing_step_1_desc">اضغط على \"فتح\" أعلاه لاختيار صورة أو فيديو من جهازك.</string>
+    <string name="landing_step_2_title">اكتشاف أو إضافة مناطق</string>
+    <string name="landing_step_2_desc">اختر \"اكتشاف الوجوه\" للبحث تلقائياً أو اضغط على \"+ إضافة\" لإضافة مناطق يدوياً.</string>
+    <string name="landing_step_3_title">ضبط المواضع</string>
+    <string name="landing_step_3_desc">اضغط على أي منطقة لتحريكها أو تغيير حجمها أو تتبع العناصر أو تعيين إطارات مفتاحية.</string>
+    <string name="landing_step_4_title">اختيار التمويه</string>
+    <string name="landing_step_4_desc">عند الانتهاء، اضغط على \"متابعة\" لاختيار طريقة إخفاء كل منطقة.</string>
+    <string name="landing_step_4_privacy_tip">لأقصى خصوصية، اختر \"لون صلب\" مع هامش أمان كبير.</string>
+    <string name="landing_step_5_title">تصدير</string>
+    <string name="landing_step_5_desc">اضغط على \"تصدير\" في الأعلى لحفظ الصورة أو الفيديو بعد التمويه.</string>
+
+    <!-- Top Action Bar & Dropdowns -->
+    <string name="btn_load_file">فتح</string>
+    <string name="btn_continue">متابعة</string>
+    <string name="select_people">تحديد</string>
+    <string name="select_in_frame">في الإطار (%1$d)</string>
+    <string name="select_in_frame_empty">في الإطار</string>
+    <string name="select_all_people">تحديد الكل (%1$d)</string>
+    <string name="outlines">الحدود</string>
+    <string name="deselect_all">إلغاء التحديد</string>
+    <string name="detection_sensitivity">الحساسية</string>
+    <string name="sensitivity_hint">الأقل = أخطاء أقل</string>
+    <string name="detection_model_label">نموذج الوجوه</string>
+    <string name="detection_model_centerface">CenterFace</string>
+    <string name="detection_model_yunet">YuNet</string>
+    <string name="detection_model_hint">CenterFace: أدق للوجوه الصغيرة/الجانبية · YuNet: أسرع بكثير</string>
+    <string name="sample_rate">الدقة</string>
+    <string name="btn_export">تصدير</string>
+
+    <!-- Face Detection & Manual Keyframing -->
+    <string name="btn_recognize_faces">اكتشاف الوجوه</string>
+    <string name="recognize_faces_warning">ستتم إزالة جميع الوجوه التي تم تتبعها تلقائياً مسبقاً.</string>
+    <string name="btn_start_recognition">بدء</string>
+    <string name="btn_select_in_picture_short">بالإطار</string>
+    <string name="btn_select_all_short">الكل</string>
+    <string name="btn_clear_selection_short">مسح</string>
+    <string name="dialog_delete_face_title">حذف الوجه؟</string>
+    <string name="dialog_delete_face_desc">سيتم حذف الوجه المحدد وجميع إطارات التتبع المفتاحية المرتبطة به في الفيديو.</string>
+    <string name="dialog_delete_region_title">حذف المنطقة؟</string>
+    <string name="dialog_delete_region_desc">سيتم حذف المنطقة المحددة وجميع إطارات التتبع المفتاحية المرتبطة بها في الفيديو.</string>
+    <string name="keyframe_prev">الإطار المفتاحي السابق</string>
+    <string name="keyframe_next">الإطار المفتاحي التالي</string>
+    <string name="keyframe_set">تعيين إطار مفتاحي</string>
+    <string name="keyframe_delete">حذف الإطار المفتاحي</string>
+    <string name="transform_pad_hint">اسحب للتحريك • قرّب للتكبير/التصغير • دوّر بإصبعين</string>
+    <string name="transform_mode_rotate">تدوير %1$d°</string>
+    <string name="transform_mode_width">تغيير العرض</string>
+    <string name="transform_mode_height">تغيير الارتفاع</string>
+    <string name="transform_mode_uniform">تحجيم متناسب</string>
+    <string name="transform_reset_rotation">إعادة التدوير</string>
+    <string name="face_detection_prompt">اضغط على \"اكتشاف الوجوه\" أو \"+ إضافة\" لإضافة منطقة. اضغط على منطقة أعلاه أو على الفيديو لتعديل الإطارات المفتاحية.</string>
+
+    <!-- Timeline & Playback -->
+    <string name="analyzing_progress">جارٍ التحليل (%1$d%%)</string>
+    <string name="exporting_progress">جارٍ تصدير الفيديو (%1$d%%)</string>
+    <string name="notification_channel_processing_desc">يعرض التقدم أثناء تحليل الوسائط أو تصدير الفيديو</string>
+    <string name="play_video">تشغيل الفيديو</string>
+    <string name="pause_video">إيقاف مؤقت</string>
+    <string name="seek_backward_1s">الإطار السابق</string>
+    <string name="seek_forward_1s">الإطار التالي</string>
+    <string name="fullscreen_enter">ملء الشاشة</string>
+    <string name="fullscreen_exit">إنهاء ملء الشاشة</string>
+
+    <!-- Presets Bar -->
+    <string name="presets_label">قوالب:</string>
+    <string name="save_preset">حفظ قالب</string>
+    <string name="save_preset_content_desc">حفظ الإعدادات الحالية كقالب</string>
+    <string name="delete_preset">حذف القالب</string>
+    <string name="save_preset_dialog_title">حفظ قالب</string>
+    <string name="save_preset_dialog_desc">أدخل اسماً لهذا القالب لتطبيقه بسرعة على أي منطقة في صورك أو فيديوهاتك.</string>
+    <string name="preset_name_hint">اسم القالب</string>
+    <string name="preset_name_placeholder">مثال: تمويه قوي للحشد</string>
+
+    <!-- Censor Settings Panel -->
+    <string name="censoring_status">الإخفاء</string>
+    <string name="target_none">لا شيء</string>
+    <string name="mask_shape">شكل القناع</string>
+    <string name="shape_oval">بيضاوي</string>
+    <string name="shape_box">مربع</string>
+    <string name="censor_type">نوع الإخفاء</string>
+    <string name="type_blur">تمويه</string>
+    <string name="type_mosaic">فسيفساء</string>
+    <string name="type_solid">لون صلب</string>
+    <string name="type_emoji">إيموجي</string>
+    <string name="type_custom_png">صورة</string>
+    <string name="blur_strength">قوة التمويه</string>
+    <string name="mosaic_size">حجم الفسيفساء</string>
+    <string name="safety_margin">هامش الأمان</string>
+    <string name="solid_color_fill">تعبئة بلون صلب</string>
+    <string name="color_picker_title">لون مخصص</string>
+    <string name="color_picker_desc">فتح منتقي الألوان</string>
+    <string name="color_pipette_desc">التقاط لون من الفيديو</string>
+    <string name="pipette_active_hint">اضغط أو اضغط مطولاً على الفيديو لاختيار لون</string>
+    <string name="hex_color_label">لون Hex</string>
+    <string name="select_emoji">اختر إيموجي</string>
+    <string name="custom_emoji">ملصق / إيموجي</string>
+    <string name="active_sticker_chip">ملصق</string>
+    <string name="custom_emoji_dialog_title">إيموجي أو ملصق</string>
+    <string name="custom_emoji_hint">اكتب إيموجي أو اختر ملصقاً من لوحة المفاتيح</string>
+    <string name="custom_image_title">صورة مخصصة</string>
+    <string name="pick_image_from_gallery">اختر PNG / صورة</string>
+    <string name="custom_image_active">الصورة المخصصة نشطة</string>
+    <string name="remove_image">إزالة</string>
+    <string name="mixed_values">قيم مختلطة</string>
+    <string name="differing_censor_types_hint">المناطق المحددة لها أنواع إخفاء مختلفة. اختر خياراً أعلاه لتوحيدها.</string>
+    <string name="confirm">موافق</string>
+
+    <!-- Export Dialog -->
+    <string name="export_settings_video_title">تصدير الفيديو</string>
+    <string name="export_settings_image_title">تصدير الصورة</string>
+    <string name="export_quality_label">الجودة</string>
+    <string name="export_preset_compact">مضغوط</string>
+    <string name="export_preset_balanced">متوازن</string>
+    <string name="export_preset_high">عالية</string>
+    <string name="export_advanced_options">خيارات متقدمة</string>
+    <string name="export_video_codec_label">الترميز</string>
+    <string name="export_codec_h264">H.264</string>
+    <string name="export_codec_h265">H.265</string>
+    <string name="export_resolution_label">الدقة</string>
+    <string name="export_resolution_original">الأصلية</string>
+    <string name="export_resolution_4k">4K</string>
+    <string name="export_resolution_1440p">1440p</string>
+    <string name="export_resolution_1080p">1080p</string>
+    <string name="export_resolution_720p">720p</string>
+    <string name="export_resolution_2048px">2048px</string>
+    <string name="export_resolution_1080px">1080px</string>
+    <string name="export_bitrate_label">معدل البت للفيديو</string>
+    <string name="export_bitrate_hint">ارتفاع معدل البت يزيد التفاصيل وحجم الملف</string>
+    <string name="export_bitrate_badge">%1$d Mbps</string>
+    <string name="export_keep_audio_label">تضمين الصوت</string>
+    <string name="export_image_format_label">الصيغة</string>
+    <string name="export_format_jpeg">JPEG</string>
+    <string name="export_format_png">PNG</string>
+    <string name="export_image_quality_label">جودة الضغط</string>
+    <string name="export_image_quality_hint_jpeg">انخفاض الجودة يقلل حجم الملف</string>
+    <string name="export_image_quality_hint_png">PNG بدون فقدان (شريط الضغط غير مستخدم)</string>
+    <string name="export_estimated_size">تقديري ~%1$s</string>
+    <string name="export_image_lossless">بدون فقدان</string>
+    <string name="exporting_video_title">تصدير الفيديو</string>
+    <string name="exporting_video_desc">معالجة إطارات الفيديو وتطبيق مرشحات الإخفاء…</string>
+    <string name="exporting_image_title">تصدير الصورة</string>
+    <string name="exporting_image_desc">تطبيق مرشحات الإخفاء على الصورة…</string>
+    <string name="export_complete_title">اكتمل التصدير</string>
+    <string name="export_complete_desc">تم حفظ الفيديو بنجاح في الوجهة المختارة.</string>
+    <string name="export_complete_desc_image">تم حفظ الصورة بنجاح في الوجهة المختارة.</string>
+    <string name="share_video_title">مشاركة فيديو مجهول الهوية</string>
+    <string name="share_image_title">مشاركة صورة مجهولة الهوية</string>
+
+    <!-- Presets -->
+    <string name="preset_classic_blur">تمويه كلاسيكي</string>
+    <string name="preset_face_mosaic">بكسل للوجه</string>
+    <string name="preset_blackout_box">مربع أسود صلب</string>
+    <string name="preset_mask_emoji">قناع إيموجي</string>
+    <string name="custom_preset_default">قالب مخصص</string>
+
+    <!-- Solid Color Swatches -->
+    <string name="color_black">أسود</string>
+    <string name="color_white">أبيض</string>
+    <string name="color_charcoal">فحمي</string>
+    <string name="color_gray">رمادي</string>
+    <string name="color_crimson">قرمزي</string>
+    <string name="color_orange">برتقالي</string>
+    <string name="color_amber">كهرماني</string>
+    <string name="color_green">أخضر</string>
+    <string name="color_blue">أزرق ملكي</string>
+    <string name="color_purple">بنفسجي</string>
+
+    <!-- Errors -->
+    <string name="error_load_image">تعذر فتح الصورة: %1$s</string>
+    <string name="error_load_video">تعذر فتح الفيديو: %1$s</string>
+    <string name="error_analysis_failed">فشل التحليل: %1$s</string>
+    <string name="error_export_failed">فشل التصدير: %1$s</string>
+    <string name="error_unknown">خطأ غير معروف</string>
+
+    <!-- Areas & Draw Mode -->
+    <string name="detected_areas_header">المناطق</string>
+    <string name="no_areas_tracked_inline">لا توجد مناطق بعد. اضغط \"اكتشاف الوجوه\" أو + إضافة.</string>
+    <string name="btn_add_region">إضافة</string>
+    <string name="region_shape_circle">دائرة</string>
+    <string name="region_shape_rectangle">مستطيل</string>
+    <string name="region_shape_draw">رسم</string>
+    <string name="btn_finish_draw">إنهاء</string>
+    <string name="btn_eraser">ممحاة</string>
+    <string name="btn_edit_draw_brush">تعديل الفرشاة</string>
+    <string name="btn_follow_object">تتبع العنصر</string>
+    <string name="btn_follow_object_progress">جارٍ التتبع (%1$d%%)</string>
+    <string name="follow_sample_rate">الدقة</string>
+    <string name="follow_adapt_shape_label">تكييف الشكل تلقائياً</string>
+    <string name="follow_adapt_shape_hint">يكيّف الموضع والشكل معاً. بطيء جداً؛ تقليل الفاصل بين الإطارات يزيد وقت المعالجة.</string>
+    <string name="sample_rate_preset_low">منخفضة</string>
+    <string name="sample_rate_preset_medium">متوسطة</string>
+    <string name="sample_rate_preset_max">الحد الأقصى</string>
+    <string name="sample_rate_extended_options">إعدادات موسعة</string>
+    <string name="sample_rate_summary_max">الأكثر أماناً - أفضل تتبع، بطيء</string>
+    <string name="sample_rate_summary_medium">متوازن - تتبع جيد</string>
+    <string name="sample_rate_summary_low">الأسرع - تتبع غير دقيق</string>
+    <string name="sample_rate_summary_custom">مخصص</string>
+    <string name="sample_frame_step_label">فاصل التتبع</string>
+    <string name="sample_frame_step_badge_single">كل إطار</string>
+    <string name="sample_frame_step_badge">كل %1$d إطارات</string>
+    <string name="sample_frame_step_hint">1 = الأكثر أماناً، الأعلى = أسرع</string>
+    <string name="draw_brush_size">حجم الفرشاة</string>
+    <string name="btn_delete_region_track">حذف المنطقة</string>
+    <string name="target_active">نشط</string>
+    <string name="censor_regions_prompt">حدد منطقة أعلاه (أو فعّل التحديد في ملء الشاشة) لضبط إعدادات الإخفاء.</string>
+    <string name="region_track_label">منطقة %1$d</string>
+    <string name="value_px_badge">%1$d px</string>
+    <string name="share_clip_label">وسائط مجهولة الهوية</string>
+    <string name="error_image_bitmap_unavailable">صورة البت ماب غير متوفرة</string>
+</resources>

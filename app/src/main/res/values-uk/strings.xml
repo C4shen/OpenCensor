@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App & General -->
+    <string name="app_name">OpenCensor</string>
+    <string name="cancel">Скасувати</string>
+    <string name="save">Зберегти</string>
+    <string name="done">Готово</string>
+    <string name="share">Поділитися</string>
+    <string name="undo">Скасувати дію</string>
+    <string name="redo">Повторити</string>
+    <string name="delete">Видалити</string>
+
+    <!-- Navigation & Pages -->
+    <string name="nav_back">Назад</string>
+    <string name="reset_zoom">Скинути</string>
+
+    <!-- Landing & Tutorial Page -->
+    <string name="landing_tutorial_heading">Як це працює</string>
+    <string name="landing_step_1_title">Завантажте файл</string>
+    <string name="landing_step_1_desc">Натисніть \"Відкрити\" вгорі, щоб вибрати зображення або відео з пристрою.</string>
+    <string name="landing_step_2_title">Виявіть або додайте області</string>
+    <string name="landing_step_2_desc">Виберіть \"Знайти обличчя\", щоб знайти їх автоматично, або \"+ Додати\" для ручного додавання.</string>
+    <string name="landing_step_3_title">Налаштуйте позиції</string>
+    <string name="landing_step_3_desc">Торкніться області, щоб перемістити її, змінити розмір, відстежити об\'єкт або додати ключові кадри.</string>
+    <string name="landing_step_4_title">Виберіть тип цензури</string>
+    <string name="landing_step_4_desc">Коли все буде готово, натисніть \"Далі\", щоб вибрати спосіб приховування кожної області.</string>
+    <string name="landing_step_4_privacy_tip">Для максимальної приватності оберіть \"Суцільний\" із великим запасом безпеки.</string>
+    <string name="landing_step_5_title">Експорт</string>
+    <string name="landing_step_5_desc">Натисніть \"Експорт\" угорі праворуч, щоб зберегти оброблене зображення або відео.</string>
+
+    <!-- Top Action Bar & Dropdowns -->
+    <string name="btn_load_file">Відкрити</string>
+    <string name="btn_continue">Далі</string>
+    <string name="select_people">Вибрати</string>
+    <string name="select_in_frame">У кадрі (%1$d)</string>
+    <string name="select_in_frame_empty">У кадрі</string>
+    <string name="select_all_people">Усі (%1$d)</string>
+    <string name="outlines">Контури</string>
+    <string name="deselect_all">Зняти вибір</string>
+    <string name="detection_sensitivity">Чутливість</string>
+    <string name="sensitivity_hint">Нижча = менше хибних спрацьовувань</string>
+    <string name="detection_model_label">Модель облич</string>
+    <string name="detection_model_centerface">CenterFace</string>
+    <string name="detection_model_yunet">YuNet</string>
+    <string name="detection_model_hint">CenterFace: краще для дрібних/бокових облич · YuNet: значно швидше</string>
+    <string name="sample_rate">Точність</string>
+    <string name="btn_export">Експорт</string>
+
+    <!-- Face Detection & Manual Keyframing -->
+    <string name="btn_recognize_faces">Знайти обличчя</string>
+    <string name="recognize_faces_warning">Усі раніше автоматично відстежені обличчя буде видалено.</string>
+    <string name="btn_start_recognition">Почати</string>
+    <string name="btn_select_in_picture_short">У кадрі</string>
+    <string name="btn_select_all_short">Усі</string>
+    <string name="btn_clear_selection_short">Очистити</string>
+    <string name="dialog_delete_face_title">Видалити обличчя?</string>
+    <string name="dialog_delete_face_desc">Вибране обличчя та всі пов\'язані ключові кадри у відео буде видалено.</string>
+    <string name="dialog_delete_region_title">Видалити область?</string>
+    <string name="dialog_delete_region_desc">Вибрану область та всі пов\'язані ключові кадри у відео буде видалено.</string>
+    <string name="keyframe_prev">Попередній ключовий кадр</string>
+    <string name="keyframe_next">Наступний ключовий кадр</string>
+    <string name="keyframe_set">Поставити ключовий кадр</string>
+    <string name="keyframe_delete">Видалити ключовий кадр</string>
+    <string name="transform_pad_hint">Перетягуйте для переміщення • Зводьте/розводьте для масштабу • Повертайте двома пальцями</string>
+    <string name="transform_mode_rotate">Поворот %1$d°</string>
+    <string name="transform_mode_width">Масштаб ширини</string>
+    <string name="transform_mode_height">Масштаб висоти</string>
+    <string name="transform_mode_uniform">Пропорц. масштаб</string>
+    <string name="transform_reset_rotation">Скинути поворот</string>
+    <string name="face_detection_prompt">Натисніть \"Знайти обличчя\" або \"+ Додати\", щоб додати область. Торкніться області вгорі або на відео, щоб редагувати ключові кадри.</string>
+
+    <!-- Timeline & Playback -->
+    <string name="analyzing_progress">Аналіз (%1$d%%)</string>
+    <string name="exporting_progress">Експорт відео (%1$d%%)</string>
+    <string name="notification_channel_processing_desc">Показує перебіг аналізу медіафайлів або експорту відео</string>
+    <string name="play_video">Відтворити</string>
+    <string name="pause_video">Пауза</string>
+    <string name="seek_backward_1s">Попередній кадр</string>
+    <string name="seek_forward_1s">Наступний кадр</string>
+    <string name="fullscreen_enter">На весь екран</string>
+    <string name="fullscreen_exit">Вийти з повноекранного режиму</string>
+
+    <!-- Presets Bar -->
+    <string name="presets_label">Шаблони:</string>
+    <string name="save_preset">Зберегти шаблон</string>
+    <string name="save_preset_content_desc">Зберегти поточні налаштування як шаблон</string>
+    <string name="delete_preset">Видалити шаблон</string>
+    <string name="save_preset_dialog_title">Зберегти шаблон</string>
+    <string name="save_preset_dialog_desc">Введіть назву шаблону цензури, щоб швидко застосовувати його до будь-якої області.</string>
+    <string name="preset_name_hint">Назва шаблону</string>
+    <string name="preset_name_placeholder">напр., Сильне розмиття натовпу</string>
+
+    <!-- Censor Settings Panel -->
+    <string name="censoring_status">Цензура</string>
+    <string name="target_none">Немає</string>
+    <string name="mask_shape">Форма маски</string>
+    <string name="shape_oval">Овал</string>
+    <string name="shape_box">Прямок.</string>
+    <string name="censor_type">Тип цензури</string>
+    <string name="type_blur">Розмиття</string>
+    <string name="type_mosaic">Мозаїка</string>
+    <string name="type_solid">Колір</string>
+    <string name="type_emoji">Емодзі</string>
+    <string name="type_custom_png">Картинка</string>
+    <string name="blur_strength">Сила розмиття</string>
+    <string name="mosaic_size">Розмір мозаїки</string>
+    <string name="safety_margin">Запас безпеки</string>
+    <string name="solid_color_fill">Суцільна заливка</string>
+    <string name="color_picker_title">Власний колір</string>
+    <string name="color_picker_desc">Відкрити палітру</string>
+    <string name="color_pipette_desc">Вибрати колір із відео</string>
+    <string name="pipette_active_hint">Торкніться або утримуйте відео, щоб вибрати колір</string>
+    <string name="hex_color_label">Hex-колір</string>
+    <string name="select_emoji">Вибрати емодзі</string>
+    <string name="custom_emoji">Стікер / Емодзі</string>
+    <string name="active_sticker_chip">Стікер</string>
+    <string name="custom_emoji_dialog_title">Емодзі або стікер</string>
+    <string name="custom_emoji_hint">Введіть емодзі або виберіть стікер із клавіатури</string>
+    <string name="custom_image_title">Власне зображення</string>
+    <string name="pick_image_from_gallery">Вибрати PNG / фото</string>
+    <string name="custom_image_active">Власне зображення активне</string>
+    <string name="remove_image">Видалити</string>
+    <string name="mixed_values">Різні значення</string>
+    <string name="differing_censor_types_hint">Вибрані області мають різні типи цензури. Оберіть варіант вище, щоб уніфікувати їх.</string>
+    <string name="confirm">OK</string>
+
+    <!-- Export Dialog -->
+    <string name="export_settings_video_title">Експорт відео</string>
+    <string name="export_settings_image_title">Експорт зображення</string>
+    <string name="export_quality_label">Якість</string>
+    <string name="export_preset_compact">Компактна</string>
+    <string name="export_preset_balanced">Збалансов.</string>
+    <string name="export_preset_high">Висока</string>
+    <string name="export_advanced_options">Додаткові параметри</string>
+    <string name="export_video_codec_label">Кодування</string>
+    <string name="export_codec_h264">H.264</string>
+    <string name="export_codec_h265">H.265</string>
+    <string name="export_resolution_label">Роздільність</string>
+    <string name="export_resolution_original">Оригінал</string>
+    <string name="export_resolution_4k">4K</string>
+    <string name="export_resolution_1440p">1440p</string>
+    <string name="export_resolution_1080p">1080p</string>
+    <string name="export_resolution_720p">720p</string>
+    <string name="export_resolution_2048px">2048px</string>
+    <string name="export_resolution_1080px">1080px</string>
+    <string name="export_bitrate_label">Бітрейт відео</string>
+    <string name="export_bitrate_hint">Вищий бітрейт підвищує деталізацію та розмір файлу</string>
+    <string name="export_bitrate_badge">%1$d Mbps</string>
+    <string name="export_keep_audio_label">Зберегти звук</string>
+    <string name="export_image_format_label">Формат</string>
+    <string name="export_format_jpeg">JPEG</string>
+    <string name="export_format_png">PNG</string>
+    <string name="export_image_quality_label">Якість стиснення</string>
+    <string name="export_image_quality_hint_jpeg">Нижча якість зменшує розмір файлу</string>
+    <string name="export_image_quality_hint_png">PNG без втрат (повзунок стиснення неактивний)</string>
+    <string name="export_estimated_size">Прибл. ~%1$s</string>
+    <string name="export_image_lossless">Без втрат</string>
+    <string name="exporting_video_title">Експорт відео</string>
+    <string name="exporting_video_desc">Обробка кадрів відео та накладання фільтрів…</string>
+    <string name="exporting_image_title">Експорт зображення</string>
+    <string name="exporting_image_desc">Накладання фільтрів цензури на зображення…</string>
+    <string name="export_complete_title">Експорт завершено</string>
+    <string name="export_complete_desc">Відео успішно збережено у вибране місце.</string>
+    <string name="export_complete_desc_image">Зображення успішно збережено у вибране місце.</string>
+    <string name="share_video_title">Поділитися анонімізованим відео</string>
+    <string name="share_image_title">Поділитися анонімізованим фото</string>
+
+    <!-- Presets -->
+    <string name="preset_classic_blur">Класичне розмиття</string>
+    <string name="preset_face_mosaic">Пікселізація обличчя</string>
+    <string name="preset_blackout_box">Чорний прямокутник</string>
+    <string name="preset_mask_emoji">Емодзі маска</string>
+    <string name="custom_preset_default">Власний шаблон</string>
+
+    <!-- Solid Color Swatches -->
+    <string name="color_black">Чорний</string>
+    <string name="color_white">Білий</string>
+    <string name="color_charcoal">Антрацит</string>
+    <string name="color_gray">Сірий</string>
+    <string name="color_crimson">Малиновий</string>
+    <string name="color_orange">Помаранчевий</string>
+    <string name="color_amber">Бурштиновий</string>
+    <string name="color_green">Зелений</string>
+    <string name="color_blue">Королівський синій</string>
+    <string name="color_purple">Фіолетовий</string>
+
+    <!-- Errors -->
+    <string name="error_load_image">Не вдалося відкрити зображення: %1$s</string>
+    <string name="error_load_video">Не вдалося відкрити відео: %1$s</string>
+    <string name="error_analysis_failed">Помилка аналізу: %1$s</string>
+    <string name="error_export_failed">Помилка експорту: %1$s</string>
+    <string name="error_unknown">Невідома помилка</string>
+
+    <!-- Areas & Draw Mode -->
+    <string name="detected_areas_header">Області</string>
+    <string name="no_areas_tracked_inline">Ще немає областей. Натисніть \"Знайти обличчя\" або + Додати.</string>
+    <string name="btn_add_region">Додати</string>
+    <string name="region_shape_circle">Коло</string>
+    <string name="region_shape_rectangle">Прямокутник</string>
+    <string name="region_shape_draw">Малювати</string>
+    <string name="btn_finish_draw">Готово</string>
+    <string name="btn_eraser">Гумка</string>
+    <string name="btn_edit_draw_brush">Пензель</string>
+    <string name="btn_follow_object">Стежити за об\'єктом</string>
+    <string name="btn_follow_object_progress">Відстеження (%1$d%%)</string>
+    <string name="follow_sample_rate">Точність</string>
+    <string name="follow_adapt_shape_label">Автоадаптація форми</string>
+    <string name="follow_adapt_shape_hint">Адаптує не лише позицію, а й форму. Дуже повільно; менший крок кадрів збільшує час обробки.</string>
+    <string name="sample_rate_preset_low">Низька</string>
+    <string name="sample_rate_preset_medium">Середня</string>
+    <string name="sample_rate_preset_max">Макс.</string>
+    <string name="sample_rate_extended_options">Розширені параметри</string>
+    <string name="sample_rate_summary_max">Найнадійніше - найкраще відстеження, повільно</string>
+    <string name="sample_rate_summary_medium">Збалансовано - добре відстеження</string>
+    <string name="sample_rate_summary_low">Найшвидше - менш точне</string>
+    <string name="sample_rate_summary_custom">Власне</string>
+    <string name="sample_frame_step_label">Інтервал відстеження</string>
+    <string name="sample_frame_step_badge_single">Кожен кадр</string>
+    <string name="sample_frame_step_badge">Кожні %1$d к.</string>
+    <string name="sample_frame_step_hint">1 = найнадійніше, більше = швидше</string>
+    <string name="draw_brush_size">Розмір пензля</string>
+    <string name="btn_delete_region_track">Видалити область</string>
+    <string name="target_active">Активна</string>
+    <string name="censor_regions_prompt">Виберіть область угорі (або ввімкніть «Вибрати» у повноекранному режимі), щоб налаштувати цензуру.</string>
+    <string name="region_track_label">Область %1$d</string>
+    <string name="value_px_badge">%1$d px</string>
+    <string name="share_clip_label">Анонімізовані медіа</string>
+    <string name="error_image_bitmap_unavailable">Растрове зображення недоступне</string>
+</resources>

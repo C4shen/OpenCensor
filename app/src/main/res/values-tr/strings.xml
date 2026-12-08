@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App & General -->
+    <string name="app_name">OpenCensor</string>
+    <string name="cancel">İptal</string>
+    <string name="save">Kaydet</string>
+    <string name="done">Bitti</string>
+    <string name="share">Paylaş</string>
+    <string name="undo">Geri Al</string>
+    <string name="redo">Yinele</string>
+    <string name="delete">Sil</string>
+
+    <!-- Navigation & Pages -->
+    <string name="nav_back">Geri</string>
+    <string name="reset_zoom">Sıfırla</string>
+
+    <!-- Landing & Tutorial Page -->
+    <string name="landing_tutorial_heading">Nasıl çalışır</string>
+    <string name="landing_step_1_title">Dosya yükle</string>
+    <string name="landing_step_1_desc">Cihazınızdan bir görsel veya video seçmek için yukarıdaki \"Dosya yükle\"ye dokunun.</string>
+    <string name="landing_step_2_title">Alanları algıla veya ekle</string>
+    <string name="landing_step_2_desc">Otomatik bulmak için \"Yüzleri algıla\"yı seçin veya elle alan eklemek için \"+ Ekle\"ye dokunun.</string>
+    <string name="landing_step_3_title">Alan konumlarını ayarla</string>
+    <string name="landing_step_3_desc">Taşımak, boyutlandırmak, nesne takip etmek veya anahtar kare eklemek için bir alana dokunun.</string>
+    <string name="landing_step_4_title">Sansür türü seç</string>
+    <string name="landing_step_4_desc">Hazır olduğunuzda her alanı nasıl gizleyeceğinizi seçmek için \"Devam\"a dokunun.</string>
+    <string name="landing_step_4_privacy_tip">En yüksek gizlilik için geniş bir Güvenlik Payı ile \"Düz Renk\"i seçin.</string>
+    <string name="landing_step_5_title">Dışa aktar</string>
+    <string name="landing_step_5_desc">Sansürlenmiş görseli veya videoyu kaydetmek için sağ üstteki \"Dışa aktar\"a dokunun.</string>
+
+    <!-- Top Action Bar & Dropdowns -->
+    <string name="btn_load_file">Dosya aç</string>
+    <string name="btn_continue">Devam</string>
+    <string name="select_people">Seç</string>
+    <string name="select_in_frame">Karede seç (%1$d)</string>
+    <string name="select_in_frame_empty">Karede seç</string>
+    <string name="select_all_people">Tümünü seç (%1$d)</string>
+    <string name="outlines">Çizgiler</string>
+    <string name="deselect_all">Seçimi kaldır</string>
+    <string name="detection_sensitivity">Hassasiyet</string>
+    <string name="sensitivity_hint">Düşük = daha az yanlış algılama</string>
+    <string name="detection_model_label">Yüz modeli</string>
+    <string name="detection_model_centerface">CenterFace</string>
+    <string name="detection_model_yunet">YuNet</string>
+    <string name="detection_model_hint">CenterFace: küçük/yan yüzlerde daha iyi · YuNet: çok daha hızlı</string>
+    <string name="sample_rate">Doğruluk</string>
+    <string name="btn_export">Dışa aktar</string>
+
+    <!-- Face Detection & Manual Keyframing -->
+    <string name="btn_recognize_faces">Yüzleri algıla</string>
+    <string name="recognize_faces_warning">Daha önce otomatik olarak takip edilen tüm yüzler kaldırılacak.</string>
+    <string name="btn_start_recognition">Başlat</string>
+    <string name="btn_select_in_picture_short">Karede</string>
+    <string name="btn_select_all_short">Tümü</string>
+    <string name="btn_clear_selection_short">Temizle</string>
+    <string name="dialog_delete_face_title">Yüz silinsin mi?</string>
+    <string name="dialog_delete_face_desc">Seçili yüz ve videodaki ilgili tüm takip anahtar kareleri kaldırılacak.</string>
+    <string name="dialog_delete_region_title">Alan silinsin mi?</string>
+    <string name="dialog_delete_region_desc">Seçili alan ve videodaki ilgili tüm takip anahtar kareleri kaldırılacak.</string>
+    <string name="keyframe_prev">Önceki anahtar kare</string>
+    <string name="keyframe_next">Sonraki anahtar kare</string>
+    <string name="keyframe_set">Anahtar kare ekle</string>
+    <string name="keyframe_delete">Anahtar kareyi sil</string>
+    <string name="transform_pad_hint">Taşımak için sürükle • Ölçeklemek için kıstır • İki parmakla döndür</string>
+    <string name="transform_mode_rotate">Döndür %1$d°</string>
+    <string name="transform_mode_width">Genişliği ölçekle</string>
+    <string name="transform_mode_height">Yüksekliği ölçekle</string>
+    <string name="transform_mode_uniform">Orantılı ölçekle</string>
+    <string name="transform_reset_rotation">Döndürmeyi sıfırla</string>
+    <string name="face_detection_prompt">Otomatik bulmak için \"Yüzleri algıla\"ya veya elle eklemek için \"+ Ekle\"ye dokunun. Anahtar kareleri düzenlemek için yukarıdaki veya videodaki bir alana dokunun.</string>
+
+    <!-- Timeline & Playback -->
+    <string name="analyzing_progress">Analiz ediliyor (%1$d%%)</string>
+    <string name="exporting_progress">Video dışa aktarılıyor (%1$d%%)</string>
+    <string name="notification_channel_processing_desc">Medya analizi veya video dışa aktarma ilerlemesini gösterir</string>
+    <string name="play_video">Videoyu oynat</string>
+    <string name="pause_video">Videoyu duraklat</string>
+    <string name="seek_backward_1s">Önceki kare</string>
+    <string name="seek_forward_1s">Sonraki kare</string>
+    <string name="fullscreen_enter">Tam ekran</string>
+    <string name="fullscreen_exit">Tam ekrandan çık</string>
+
+    <!-- Presets Bar -->
+    <string name="presets_label">Şablonlar:</string>
+    <string name="save_preset">Şablonu kaydet</string>
+    <string name="save_preset_content_desc">Mevcut ayarları şablon olarak kaydet</string>
+    <string name="delete_preset">Şablonu sil</string>
+    <string name="save_preset_dialog_title">Şablonu Kaydet</string>
+    <string name="save_preset_dialog_desc">Görsel veya videolarınızdaki herhangi bir alana hızlıca uygulamak için bu sansür şablonuna bir ad verin.</string>
+    <string name="preset_name_hint">Şablon adı</string>
+    <string name="preset_name_placeholder">ör. Yoğun Kalabalık Bulanıklığı</string>
+
+    <!-- Censor Settings Panel -->
+    <string name="censoring_status">Sansür</string>
+    <string name="target_none">Yok</string>
+    <string name="mask_shape">Maske Şekli</string>
+    <string name="shape_oval">Oval</string>
+    <string name="shape_box">Kare</string>
+    <string name="censor_type">Sansür Türü</string>
+    <string name="type_blur">Bulanık</string>
+    <string name="type_mosaic">Mozaik</string>
+    <string name="type_solid">Düz</string>
+    <string name="type_emoji">Emoji</string>
+    <string name="type_custom_png">Görsel</string>
+    <string name="blur_strength">Bulanıklık Gücü</string>
+    <string name="mosaic_size">Mozaik Boyutu</string>
+    <string name="safety_margin">Güvenlik Payı</string>
+    <string name="solid_color_fill">Düz Renk Dolgusu</string>
+    <string name="color_picker_title">Özel Renk</string>
+    <string name="color_picker_desc">Renk seçiciyi aç</string>
+    <string name="color_pipette_desc">Videodan renk seç</string>
+    <string name="pipette_active_hint">Renk seçmek için videoya dokunun veya basılı tutun</string>
+    <string name="hex_color_label">Hex Rengi</string>
+    <string name="select_emoji">Emoji Seç</string>
+    <string name="custom_emoji">Çıkartma / Emoji</string>
+    <string name="active_sticker_chip">Çıkartma</string>
+    <string name="custom_emoji_dialog_title">Emoji veya Çıkartma</string>
+    <string name="custom_emoji_hint">Bir emoji yazın veya klavyenizden çıkartma seçin</string>
+    <string name="custom_image_title">Özel Görsel</string>
+    <string name="pick_image_from_gallery">PNG / Görsel Seç</string>
+    <string name="custom_image_active">Özel görsel etkin</string>
+    <string name="remove_image">Kaldır</string>
+    <string name="mixed_values">Karışık değerler</string>
+    <string name="differing_censor_types_hint">Seçili alanların sansür türleri farklı. Eşitlemek için yukarıdan bir seçenek seçin.</string>
+    <string name="confirm">Tamam</string>
+
+    <!-- Export Dialog -->
+    <string name="export_settings_video_title">Videoyu Dışa Aktar</string>
+    <string name="export_settings_image_title">Görseli Dışa Aktar</string>
+    <string name="export_quality_label">Kalite</string>
+    <string name="export_preset_compact">Küçük</string>
+    <string name="export_preset_balanced">Dengeli</string>
+    <string name="export_preset_high">Yüksek</string>
+    <string name="export_advanced_options">Gelişmiş seçenekler</string>
+    <string name="export_video_codec_label">Kodlama</string>
+    <string name="export_codec_h264">H.264</string>
+    <string name="export_codec_h265">H.265</string>
+    <string name="export_resolution_label">Çözünürlük</string>
+    <string name="export_resolution_original">Orijinal</string>
+    <string name="export_resolution_4k">4K</string>
+    <string name="export_resolution_1440p">1440p</string>
+    <string name="export_resolution_1080p">1080p</string>
+    <string name="export_resolution_720p">720p</string>
+    <string name="export_resolution_2048px">2048px</string>
+    <string name="export_resolution_1080px">1080px</string>
+    <string name="export_bitrate_label">Video Bit Hızı</string>
+    <string name="export_bitrate_hint">Daha yüksek bit hızı ayrıntıyı ve dosya boyutunu artırır</string>
+    <string name="export_bitrate_badge">%1$d Mbps</string>
+    <string name="export_keep_audio_label">Sesi dahil et</string>
+    <string name="export_image_format_label">Biçim</string>
+    <string name="export_format_jpeg">JPEG</string>
+    <string name="export_format_png">PNG</string>
+    <string name="export_image_quality_label">Sıkıştırma Kalitesi</string>
+    <string name="export_image_quality_hint_jpeg">Düşük kalite dosya boyutunu küçültür</string>
+    <string name="export_image_quality_hint_png">PNG kayıpsızdır (sıkıştırma kaydırıcısı kullanılmaz)</string>
+    <string name="export_estimated_size">Tahm. ~%1$s</string>
+    <string name="export_image_lossless">Kayıpsız</string>
+    <string name="exporting_video_title">Video Dışa Aktarılıyor</string>
+    <string name="exporting_video_desc">Video kareleri işleniyor ve sansür filtreleri uygulanıyor…</string>
+    <string name="exporting_image_title">Görsel Dışa Aktarılıyor</string>
+    <string name="exporting_image_desc">Görselinize sansür filtreleri uygulanıyor…</string>
+    <string name="export_complete_title">Dışa Aktarma Tamamlandı</string>
+    <string name="export_complete_desc">Videonuz seçilen konuma başarıyla kaydedildi.</string>
+    <string name="export_complete_desc_image">Görseliniz seçilen konuma başarıyla kaydedildi.</string>
+    <string name="share_video_title">Anonimleştirilmiş Videoyu Paylaş</string>
+    <string name="share_image_title">Anonimleştirilmiş Görseli Paylaş</string>
+
+    <!-- Presets -->
+    <string name="preset_classic_blur">Klasik Bulanıklık</string>
+    <string name="preset_face_mosaic">Yüz Pikselleme</string>
+    <string name="preset_blackout_box">Siyah Düz Kutu</string>
+    <string name="preset_mask_emoji">Maske Emoji</string>
+    <string name="custom_preset_default">Özel Şablon</string>
+
+    <!-- Solid Color Swatches -->
+    <string name="color_black">Siyah</string>
+    <string name="color_white">Beyaz</string>
+    <string name="color_charcoal">Kömür</string>
+    <string name="color_gray">Gri</string>
+    <string name="color_crimson">Kızıl</string>
+    <string name="color_orange">Turuncu</string>
+    <string name="color_amber">Kehribar</string>
+    <string name="color_green">Yeşil</string>
+    <string name="color_blue">Kraliyet Mavisi</string>
+    <string name="color_purple">Mor</string>
+
+    <!-- Errors -->
+    <string name="error_load_image">Görsel açılamadı: %1$s</string>
+    <string name="error_load_video">Video açılamadı: %1$s</string>
+    <string name="error_analysis_failed">Analiz başarısız: %1$s</string>
+    <string name="error_export_failed">Dışa aktarma başarısız: %1$s</string>
+    <string name="error_unknown">Bilinmeyen hata</string>
+
+    <!-- Areas & Draw Mode -->
+    <string name="detected_areas_header">Alanlar</string>
+    <string name="no_areas_tracked_inline">Henüz alan yok. \"Yüzleri algıla\" veya + Ekle\'ye dokunun.</string>
+    <string name="btn_add_region">Ekle</string>
+    <string name="region_shape_circle">Daire</string>
+    <string name="region_shape_rectangle">Dikdörtgen</string>
+    <string name="region_shape_draw">Çiz</string>
+    <string name="btn_finish_draw">Bitir</string>
+    <string name="btn_eraser">Silgi</string>
+    <string name="btn_edit_draw_brush">Fırçayı düzenle</string>
+    <string name="btn_follow_object">Nesneyi takip et</string>
+    <string name="btn_follow_object_progress">Takip ediliyor (%1$d%%)</string>
+    <string name="follow_sample_rate">Doğruluk</string>
+    <string name="follow_adapt_shape_label">Şekli otomatik uyarla</string>
+    <string name="follow_adapt_shape_hint">Yalnızca konumu değil, şekli de uyarlar. Çok yavaştır; daha küçük kare aralığı işlem süresini artırır.</string>
+    <string name="sample_rate_preset_low">Düşük</string>
+    <string name="sample_rate_preset_medium">Orta</string>
+    <string name="sample_rate_preset_max">Maks.</string>
+    <string name="sample_rate_extended_options">Genişletilmiş ayarlar</string>
+    <string name="sample_rate_summary_max">En güvenli - en iyi takip, yavaş</string>
+    <string name="sample_rate_summary_medium">Dengeli - iyi takip</string>
+    <string name="sample_rate_summary_low">En hızlı - hatalı takip olabilir</string>
+    <string name="sample_rate_summary_custom">Özel</string>
+    <string name="sample_frame_step_label">Takip aralığı</string>
+    <string name="sample_frame_step_badge_single">Her kare</string>
+    <string name="sample_frame_step_badge">Her %1$d karede</string>
+    <string name="sample_frame_step_hint">1 = en güvenli, yüksek = daha hızlı</string>
+    <string name="draw_brush_size">Fırça boyutu</string>
+    <string name="btn_delete_region_track">Alanı sil</string>
+    <string name="target_active">Etkin</string>
+    <string name="censor_regions_prompt">Sansür ayarlarını yapılandırmak için yukarıdan bir alan seçin (veya tam ekranda Seç\'i etkinleştirin).</string>
+    <string name="region_track_label">Alan %1$d</string>
+    <string name="value_px_badge">%1$d px</string>
+    <string name="share_clip_label">Anonimleştirilmiş Medya</string>
+    <string name="error_image_bitmap_unavailable">Görsel bit eşlemi kullanılamıyor</string>
+</resources>

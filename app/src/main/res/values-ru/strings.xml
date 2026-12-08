@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App & General -->
+    <string name="app_name">OpenCensor</string>
+    <string name="cancel">Отмена</string>
+    <string name="save">Сохранить</string>
+    <string name="done">Готово</string>
+    <string name="share">Поделиться</string>
+    <string name="undo">Отменить</string>
+    <string name="redo">Повторить</string>
+    <string name="delete">Удалить</string>
+
+    <!-- Navigation & Pages -->
+    <string name="nav_back">Назад</string>
+    <string name="reset_zoom">Сброс</string>
+
+    <!-- Landing & Tutorial Page -->
+    <string name="landing_tutorial_heading">Как это работает</string>
+    <string name="landing_step_1_title">Загрузите файл</string>
+    <string name="landing_step_1_desc">Нажмите \"Открыть\" выше, чтобы выбрать фото или видео с устройства.</string>
+    <string name="landing_step_2_title">Найдите или добавьте области</string>
+    <string name="landing_step_2_desc">Выберите \"Найти лица\" для автопоиска или нажмите \"+ Добавить\" для ручной области.</string>
+    <string name="landing_step_3_title">Настройте положение</string>
+    <string name="landing_step_3_desc">Нажмите на область, чтобы переместить, изменить размер, отследить объект или задать ключевые кадры.</string>
+    <string name="landing_step_4_title">Выберите тип скрытия</string>
+    <string name="landing_step_4_desc">Когда всё готово, нажмите \"Далее\", чтобы выбрать способ скрытия каждой области.</string>
+    <string name="landing_step_4_privacy_tip">Для максимальной приватности выберите \"Заливка\" с большим запасом безопасности.</string>
+    <string name="landing_step_5_title">Экспорт</string>
+    <string name="landing_step_5_desc">Нажмите \"Экспорт\" в правом верхнем углу, чтобы сохранить готовое фото или видео.</string>
+
+    <!-- Top Action Bar & Dropdowns -->
+    <string name="btn_load_file">Открыть</string>
+    <string name="btn_continue">Далее</string>
+    <string name="select_people">Выбрать</string>
+    <string name="select_in_frame">В кадре (%1$d)</string>
+    <string name="select_in_frame_empty">В кадре</string>
+    <string name="select_all_people">Все (%1$d)</string>
+    <string name="outlines">Контуры</string>
+    <string name="deselect_all">Снять выбор</string>
+    <string name="detection_sensitivity">Чувствит.</string>
+    <string name="sensitivity_hint">Ниже = меньше ложных срабатываний</string>
+    <string name="detection_model_label">Модель лиц</string>
+    <string name="detection_model_centerface">CenterFace</string>
+    <string name="detection_model_yunet">YuNet</string>
+    <string name="detection_model_hint">CenterFace: лучше для мелких и боковых лиц · YuNet: заметно быстрее</string>
+    <string name="sample_rate">Точность</string>
+    <string name="btn_export">Экспорт</string>
+
+    <!-- Face Detection & Manual Keyframing -->
+    <string name="btn_recognize_faces">Найти лица</string>
+    <string name="recognize_faces_warning">Все ранее отслеженные автоматически лица будут удалены.</string>
+    <string name="btn_start_recognition">Начать</string>
+    <string name="btn_select_in_picture_short">В кадре</string>
+    <string name="btn_select_all_short">Все</string>
+    <string name="btn_clear_selection_short">Очистить</string>
+    <string name="dialog_delete_face_title">Удалить лицо?</string>
+    <string name="dialog_delete_face_desc">Выбранное лицо и все связанные ключевые кадры в видео будут удалены.</string>
+    <string name="dialog_delete_region_title">Удалить область?</string>
+    <string name="dialog_delete_region_desc">Выбранная область и все связанные ключевые кадры в видео будут удалены.</string>
+    <string name="keyframe_prev">Предыдущий ключ</string>
+    <string name="keyframe_next">Следующий ключ</string>
+    <string name="keyframe_set">Поставить ключ</string>
+    <string name="keyframe_delete">Удалить ключ</string>
+    <string name="transform_pad_hint">Тяните для перемещения • Щипок для масштаба • Поворот двумя пальцами</string>
+    <string name="transform_mode_rotate">Поворот %1$d°</string>
+    <string name="transform_mode_width">Масштаб ширины</string>
+    <string name="transform_mode_height">Масштаб высоты</string>
+    <string name="transform_mode_uniform">Пропорц. масштаб</string>
+    <string name="transform_reset_rotation">Сбросить поворот</string>
+    <string name="face_detection_prompt">Нажмите \"Найти лица\" или \"+ Добавить\", чтобы создать область. Нажмите на область сверху или на видео для правки ключевых кадров.</string>
+
+    <!-- Timeline & Playback -->
+    <string name="analyzing_progress">Анализ (%1$d%%)</string>
+    <string name="exporting_progress">Экспорт видео (%1$d%%)</string>
+    <string name="notification_channel_processing_desc">Показывает прогресс анализа медиа или экспорта видео</string>
+    <string name="play_video">Воспроизвести</string>
+    <string name="pause_video">Пауза</string>
+    <string name="seek_backward_1s">Предыдущий кадр</string>
+    <string name="seek_forward_1s">Следующий кадр</string>
+    <string name="fullscreen_enter">На весь экран</string>
+    <string name="fullscreen_exit">Выйти из полноэкранного</string>
+
+    <!-- Presets Bar -->
+    <string name="presets_label">Пресеты:</string>
+    <string name="save_preset">Сохр. пресет</string>
+    <string name="save_preset_content_desc">Сохранить текущие настройки как пресет</string>
+    <string name="delete_preset">Удалить пресет</string>
+    <string name="save_preset_dialog_title">Сохранить пресет</string>
+    <string name="save_preset_dialog_desc">Введите название пресета, чтобы быстро применять его к любой области.</string>
+    <string name="preset_name_hint">Название пресета</string>
+    <string name="preset_name_placeholder">напр., Сильное размытие толпы</string>
+
+    <!-- Censor Settings Panel -->
+    <string name="censoring_status">Скрытие</string>
+    <string name="target_none">Нет</string>
+    <string name="mask_shape">Форма маски</string>
+    <string name="shape_oval">Овал</string>
+    <string name="shape_box">Прямоуг.</string>
+    <string name="censor_type">Тип скрытия</string>
+    <string name="type_blur">Размытие</string>
+    <string name="type_mosaic">Мозаика</string>
+    <string name="type_solid">Цвет</string>
+    <string name="type_emoji">Эмодзи</string>
+    <string name="type_custom_png">Картинка</string>
+    <string name="blur_strength">Сила размытия</string>
+    <string name="mosaic_size">Размер мозаики</string>
+    <string name="safety_margin">Запас границ</string>
+    <string name="solid_color_fill">Сплошная заливка</string>
+    <string name="color_picker_title">Свой цвет</string>
+    <string name="color_picker_desc">Открыть палитру</string>
+    <string name="color_pipette_desc">Взять цвет с видео</string>
+    <string name="pipette_active_hint">Нажмите или удерживайте на видео для выбора цвета</string>
+    <string name="hex_color_label">Hex-цвет</string>
+    <string name="select_emoji">Выбрать эмодзи</string>
+    <string name="custom_emoji">Стикер / Эмодзи</string>
+    <string name="active_sticker_chip">Стикер</string>
+    <string name="custom_emoji_dialog_title">Эмодзи или стикер</string>
+    <string name="custom_emoji_hint">Введите эмодзи или выберите стикер с клавиатуры</string>
+    <string name="custom_image_title">Своё изображение</string>
+    <string name="pick_image_from_gallery">Выбрать PNG / фото</string>
+    <string name="custom_image_active">Своё изображение активно</string>
+    <string name="remove_image">Убрать</string>
+    <string name="mixed_values">Разные значения</string>
+    <string name="differing_censor_types_hint">У выбранных областей разные типы скрытия. Выберите вариант выше, чтобы объединить их.</string>
+    <string name="confirm">OK</string>
+
+    <!-- Export Dialog -->
+    <string name="export_settings_video_title">Экспорт видео</string>
+    <string name="export_settings_image_title">Экспорт фото</string>
+    <string name="export_quality_label">Качество</string>
+    <string name="export_preset_compact">Компакт.</string>
+    <string name="export_preset_balanced">Баланс</string>
+    <string name="export_preset_high">Высокое</string>
+    <string name="export_advanced_options">Расширенные параметры</string>
+    <string name="export_video_codec_label">Кодирование</string>
+    <string name="export_codec_h264">H.264</string>
+    <string name="export_codec_h265">H.265</string>
+    <string name="export_resolution_label">Разрешение</string>
+    <string name="export_resolution_original">Оригинал</string>
+    <string name="export_resolution_4k">4K</string>
+    <string name="export_resolution_1440p">1440p</string>
+    <string name="export_resolution_1080p">1080p</string>
+    <string name="export_resolution_720p">720p</string>
+    <string name="export_resolution_2048px">2048px</string>
+    <string name="export_resolution_1080px">1080px</string>
+    <string name="export_bitrate_label">Битрейт видео</string>
+    <string name="export_bitrate_hint">Выше битрейт — больше деталей и размер файла</string>
+    <string name="export_bitrate_badge">%1$d Mbps</string>
+    <string name="export_keep_audio_label">Сохранить звук</string>
+    <string name="export_image_format_label">Формат</string>
+    <string name="export_format_jpeg">JPEG</string>
+    <string name="export_format_png">PNG</string>
+    <string name="export_image_quality_label">Качество сжатия</string>
+    <string name="export_image_quality_hint_jpeg">Ниже качество — меньше размер файла</string>
+    <string name="export_image_quality_hint_png">PNG без потерь (ползунок сжатия неактивен)</string>
+    <string name="export_estimated_size">Прим. ~%1$s</string>
+    <string name="export_image_lossless">Без потерь</string>
+    <string name="exporting_video_title">Экспорт видео</string>
+    <string name="exporting_video_desc">Обработка кадров видео и применение фильтров…</string>
+    <string name="exporting_image_title">Экспорт изображения</string>
+    <string name="exporting_image_desc">Применение фильтров скрытия к изображению…</string>
+    <string name="export_complete_title">Экспорт завершён</string>
+    <string name="export_complete_desc">Видео успешно сохранено в выбранное место.</string>
+    <string name="export_complete_desc_image">Изображение успешно сохранено в выбранное место.</string>
+    <string name="share_video_title">Поделиться анонимизированным видео</string>
+    <string name="share_image_title">Поделиться анонимизированным фото</string>
+
+    <!-- Presets -->
+    <string name="preset_classic_blur">Классическое размытие</string>
+    <string name="preset_face_mosaic">Пикселизация лица</string>
+    <string name="preset_blackout_box">Чёрный прямоугольник</string>
+    <string name="preset_mask_emoji">Эмодзи маска</string>
+    <string name="custom_preset_default">Свой пресет</string>
+
+    <!-- Solid Color Swatches -->
+    <string name="color_black">Чёрный</string>
+    <string name="color_white">Белый</string>
+    <string name="color_charcoal">Антрацит</string>
+    <string name="color_gray">Серый</string>
+    <string name="color_crimson">Малиновый</string>
+    <string name="color_orange">Оранжевый</string>
+    <string name="color_amber">Янтарный</string>
+    <string name="color_green">Зелёный</string>
+    <string name="color_blue">Королевский синий</string>
+    <string name="color_purple">Фиолетовый</string>
+
+    <!-- Errors -->
+    <string name="error_load_image">Не удалось открыть фото: %1$s</string>
+    <string name="error_load_video">Не удалось открыть видео: %1$s</string>
+    <string name="error_analysis_failed">Ошибка анализа: %1$s</string>
+    <string name="error_export_failed">Ошибка экспорта: %1$s</string>
+    <string name="error_unknown">Неизвестная ошибка</string>
+
+    <!-- Areas & Draw Mode -->
+    <string name="detected_areas_header">Области</string>
+    <string name="no_areas_tracked_inline">Областей нет. Нажмите \"Найти лица\" или + Добавить.</string>
+    <string name="btn_add_region">Добавить</string>
+    <string name="region_shape_circle">Круг</string>
+    <string name="region_shape_rectangle">Прямоугольник</string>
+    <string name="region_shape_draw">Кисть</string>
+    <string name="btn_finish_draw">Готово</string>
+    <string name="btn_eraser">Ластик</string>
+    <string name="btn_edit_draw_brush">Править кисть</string>
+    <string name="btn_follow_object">Следить за объектом</string>
+    <string name="btn_follow_object_progress">Слежение (%1$d%%)</string>
+    <string name="follow_sample_rate">Точность</string>
+    <string name="follow_adapt_shape_label">Адаптировать форму</string>
+    <string name="follow_adapt_shape_hint">Подстраивает не только положение, но и форму. Очень медленно; меньший интервал кадров увеличивает время.</string>
+    <string name="sample_rate_preset_low">Низкая</string>
+    <string name="sample_rate_preset_medium">Средняя</string>
+    <string name="sample_rate_preset_max">Макс.</string>
+    <string name="sample_rate_extended_options">Доп. настройки</string>
+    <string name="sample_rate_summary_max">Надёжнее всего - лучшее слежение, медленно</string>
+    <string name="sample_rate_summary_medium">Баланс - хорошее слежение</string>
+    <string name="sample_rate_summary_low">Быстрее всего - неточное слежение</string>
+    <string name="sample_rate_summary_custom">Вручную</string>
+    <string name="sample_frame_step_label">Интервал слежения</string>
+    <string name="sample_frame_step_badge_single">Каждый кадр</string>
+    <string name="sample_frame_step_badge">Каждые %1$d к.</string>
+    <string name="sample_frame_step_hint">1 = надёжнее всего, больше = быстрее</string>
+    <string name="draw_brush_size">Размер кисти</string>
+    <string name="btn_delete_region_track">Удалить область</string>
+    <string name="target_active">Активна</string>
+    <string name="censor_regions_prompt">Выберите область выше (или включите «Выбрать» в полноэкранном режиме), чтобы настроить скрытие.</string>
+    <string name="region_track_label">Область %1$d</string>
+    <string name="value_px_badge">%1$d px</string>
+    <string name="share_clip_label">Анонимизированные медиа</string>
+    <string name="error_image_bitmap_unavailable">Изображение недоступно</string>
+</resources>

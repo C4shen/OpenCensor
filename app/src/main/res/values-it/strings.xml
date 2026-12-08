@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App & General -->
+    <string name="app_name">OpenCensor</string>
+    <string name="cancel">Annulla</string>
+    <string name="save">Salva</string>
+    <string name="done">Fatto</string>
+    <string name="share">Condividi</string>
+    <string name="undo">Annulla</string>
+    <string name="redo">Ripeti</string>
+    <string name="delete">Elimina</string>
+
+    <!-- Navigation & Pages -->
+    <string name="nav_back">Indietro</string>
+    <string name="reset_zoom">Ripristina</string>
+
+    <!-- Landing & Tutorial Page -->
+    <string name="landing_tutorial_heading">Come funziona</string>
+    <string name="landing_step_1_title">Carica un file</string>
+    <string name="landing_step_1_desc">Tocca \"Carica\" in alto per scegliere un\'immagine o un video dal dispositivo.</string>
+    <string name="landing_step_2_title">Rileva o aggiungi aree</string>
+    <string name="landing_step_2_desc">Scegli \"Rileva volti\" per trovarli automaticamente o tocca \"+ Aggiungi\" per creare aree manuali.</string>
+    <string name="landing_step_3_title">Regola le posizioni</string>
+    <string name="landing_step_3_desc">Tocca un\'area per spostarla, ridimensionarla, seguire oggetti o aggiungere fotogrammi chiave.</string>
+    <string name="landing_step_4_title">Scegli la censura</string>
+    <string name="landing_step_4_desc">Quando sei pronto, tocca \"Continua\" per scegliere come nascondere ciascuna area.</string>
+    <string name="landing_step_4_privacy_tip">Per la massima privacy, scegli \"Tinta unita\" con un ampio margine di sicurezza.</string>
+    <string name="landing_step_5_title">Esporta</string>
+    <string name="landing_step_5_desc">Tocca \"Esporta\" in alto a destra per salvare l\'immagine o il video censurato.</string>
+
+    <!-- Top Action Bar & Dropdowns -->
+    <string name="btn_load_file">Carica</string>
+    <string name="btn_continue">Continua</string>
+    <string name="select_people">Selez.</string>
+    <string name="select_in_frame">Nel fotogramma (%1$d)</string>
+    <string name="select_in_frame_empty">Nel fotogramma</string>
+    <string name="select_all_people">Seleziona tutto (%1$d)</string>
+    <string name="outlines">Contorni</string>
+    <string name="deselect_all">Deseleziona tutto</string>
+    <string name="detection_sensitivity">Sensibilità</string>
+    <string name="sensitivity_hint">Più bassa = meno falsi positivi</string>
+    <string name="detection_model_label">Modello volti</string>
+    <string name="detection_model_centerface">CenterFace</string>
+    <string name="detection_model_yunet">YuNet</string>
+    <string name="detection_model_hint">CenterFace: migliore su volti piccoli/di lato · YuNet: molto più veloce</string>
+    <string name="sample_rate">Precisione</string>
+    <string name="btn_export">Esporta</string>
+
+    <!-- Face Detection & Manual Keyframing -->
+    <string name="btn_recognize_faces">Rileva volti</string>
+    <string name="recognize_faces_warning">Tutti i volti tracciati automaticamente in precedenza verranno rimossi.</string>
+    <string name="btn_start_recognition">Avvia</string>
+    <string name="btn_select_in_picture_short">Nel frame</string>
+    <string name="btn_select_all_short">Tutti</string>
+    <string name="btn_clear_selection_short">Svuota</string>
+    <string name="dialog_delete_face_title">Eliminare il volto?</string>
+    <string name="dialog_delete_face_desc">Rimuoverà il volto selezionato e tutti i relativi fotogrammi chiave nel video.</string>
+    <string name="dialog_delete_region_title">Eliminare l\'area?</string>
+    <string name="dialog_delete_region_desc">Rimuoverà l\'area selezionata e tutti i relativi fotogrammi chiave nel video.</string>
+    <string name="keyframe_prev">Fotogramma chiave precedente</string>
+    <string name="keyframe_next">Fotogramma chiave successivo</string>
+    <string name="keyframe_set">Imposta fotogramma chiave</string>
+    <string name="keyframe_delete">Elimina fotogramma chiave</string>
+    <string name="transform_pad_hint">Trascina per spostare • Pizzica per scalare • Ruota con due dita</string>
+    <string name="transform_mode_rotate">Ruota %1$d°</string>
+    <string name="transform_mode_width">Scala larghezza</string>
+    <string name="transform_mode_height">Scala altezza</string>
+    <string name="transform_mode_uniform">Scala proporzionale</string>
+    <string name="transform_reset_rotation">Reimposta rotazione</string>
+    <string name="face_detection_prompt">Tocca \"Rileva volti\" o \"+ Aggiungi\" per aggiungere un\'area. Tocca un\'area in alto o sul video per modificare i fotogrammi chiave.</string>
+
+    <!-- Timeline & Playback -->
+    <string name="analyzing_progress">Analisi (%1$d%%)</string>
+    <string name="exporting_progress">Esportazione video (%1$d%%)</string>
+    <string name="notification_channel_processing_desc">Mostra l\'avanzamento durante l\'analisi o l\'esportazione video</string>
+    <string name="play_video">Riproduci video</string>
+    <string name="pause_video">Metti in pausa</string>
+    <string name="seek_backward_1s">Fotogramma precedente</string>
+    <string name="seek_forward_1s">Fotogramma successivo</string>
+    <string name="fullscreen_enter">Schermo intero</string>
+    <string name="fullscreen_exit">Esci da schermo intero</string>
+
+    <!-- Presets Bar -->
+    <string name="presets_label">Predef.:</string>
+    <string name="save_preset">Salva predef.</string>
+    <string name="save_preset_content_desc">Salva impostazioni correnti come predefinito</string>
+    <string name="delete_preset">Elimina predefinito</string>
+    <string name="save_preset_dialog_title">Salva predefinito</string>
+    <string name="save_preset_dialog_desc">Inserisci un nome per applicare rapidamente questo stile a qualsiasi area di immagini o video.</string>
+    <string name="preset_name_hint">Nome predefinito</string>
+    <string name="preset_name_placeholder">es. Sfocatura folla intensa</string>
+
+    <!-- Censor Settings Panel -->
+    <string name="censoring_status">Censura</string>
+    <string name="target_none">Nessuno</string>
+    <string name="mask_shape">Forma maschera</string>
+    <string name="shape_oval">Ovale</string>
+    <string name="shape_box">Rettangolo</string>
+    <string name="censor_type">Tipo di censura</string>
+    <string name="type_blur">Sfocato</string>
+    <string name="type_mosaic">Mosaico</string>
+    <string name="type_solid">Colore</string>
+    <string name="type_emoji">Emoji</string>
+    <string name="type_custom_png">Immagine</string>
+    <string name="blur_strength">Intensità sfocatura</string>
+    <string name="mosaic_size">Dimensione mosaico</string>
+    <string name="safety_margin">Margine sicurezza</string>
+    <string name="solid_color_fill">Riempimento tinta unita</string>
+    <string name="color_picker_title">Colore personalizzato</string>
+    <string name="color_picker_desc">Apri selettore colore</string>
+    <string name="color_pipette_desc">Preleva colore dal video</string>
+    <string name="pipette_active_hint">Tocca o tieni premuto sul video per scegliere il colore</string>
+    <string name="hex_color_label">Colore Hex</string>
+    <string name="select_emoji">Scegli emoji</string>
+    <string name="custom_emoji">Sticker / Emoji</string>
+    <string name="active_sticker_chip">Sticker</string>
+    <string name="custom_emoji_dialog_title">Emoji o sticker</string>
+    <string name="custom_emoji_hint">Digita un\'emoji o scegli uno sticker dalla tastiera</string>
+    <string name="custom_image_title">Immagine personalizzata</string>
+    <string name="pick_image_from_gallery">Scegli PNG / Immagine</string>
+    <string name="custom_image_active">Immagine personalizzata attiva</string>
+    <string name="remove_image">Rimuovi</string>
+    <string name="mixed_values">Valori misti</string>
+    <string name="differing_censor_types_hint">Le aree selezionate hanno tipi di censura diversi. Scegli un\'opzione sopra per uniformarle.</string>
+    <string name="confirm">OK</string>
+
+    <!-- Export Dialog -->
+    <string name="export_settings_video_title">Esporta video</string>
+    <string name="export_settings_image_title">Esporta immagine</string>
+    <string name="export_quality_label">Qualità</string>
+    <string name="export_preset_compact">Compatta</string>
+    <string name="export_preset_balanced">Bilanciata</string>
+    <string name="export_preset_high">Alta</string>
+    <string name="export_advanced_options">Opzioni avanzate</string>
+    <string name="export_video_codec_label">Codifica</string>
+    <string name="export_codec_h264">H.264</string>
+    <string name="export_codec_h265">H.265</string>
+    <string name="export_resolution_label">Risoluzione</string>
+    <string name="export_resolution_original">Originale</string>
+    <string name="export_resolution_4k">4K</string>
+    <string name="export_resolution_1440p">1440p</string>
+    <string name="export_resolution_1080p">1080p</string>
+    <string name="export_resolution_720p">720p</string>
+    <string name="export_resolution_2048px">2048px</string>
+    <string name="export_resolution_1080px">1080px</string>
+    <string name="export_bitrate_label">Bitrate video</string>
+    <string name="export_bitrate_hint">Un bitrate più alto aumenta i dettagli e la dimensione del file</string>
+    <string name="export_bitrate_badge">%1$d Mbps</string>
+    <string name="export_keep_audio_label">Includi audio</string>
+    <string name="export_image_format_label">Formato</string>
+    <string name="export_format_jpeg">JPEG</string>
+    <string name="export_format_png">PNG</string>
+    <string name="export_image_quality_label">Qualità compressione</string>
+    <string name="export_image_quality_hint_jpeg">Una qualità inferiore riduce le dimensioni del file</string>
+    <string name="export_image_quality_hint_png">PNG è senza perdita (cursore compressione disattivato)</string>
+    <string name="export_estimated_size">Stim. ~%1$s</string>
+    <string name="export_image_lossless">Senza perdita</string>
+    <string name="exporting_video_title">Esportazione video</string>
+    <string name="exporting_video_desc">Elaborazione fotogrammi e applicazione filtri…</string>
+    <string name="exporting_image_title">Esportazione immagine</string>
+    <string name="exporting_image_desc">Applicazione filtri di censura all\'immagine…</string>
+    <string name="export_complete_title">Esportazione completata</string>
+    <string name="export_complete_desc">Il video è stato salvato nella destinazione scelta.</string>
+    <string name="export_complete_desc_image">L\'immagine è stata salvata nella destinazione scelta.</string>
+    <string name="share_video_title">Condividi video anonimizzato</string>
+    <string name="share_image_title">Condividi immagine anonimizzata</string>
+
+    <!-- Presets -->
+    <string name="preset_classic_blur">Sfocatura classica</string>
+    <string name="preset_face_mosaic">Pixelazione volto</string>
+    <string name="preset_blackout_box">Riquadro nero pieno</string>
+    <string name="preset_mask_emoji">Emoji maschera</string>
+    <string name="custom_preset_default">Predefinito perso.</string>
+
+    <!-- Solid Color Swatches -->
+    <string name="color_black">Nero</string>
+    <string name="color_white">Bianco</string>
+    <string name="color_charcoal">Antracite</string>
+    <string name="color_gray">Grigio</string>
+    <string name="color_crimson">Cremisi</string>
+    <string name="color_orange">Arancione</string>
+    <string name="color_amber">Ambra</string>
+    <string name="color_green">Verde</string>
+    <string name="color_blue">Blu reale</string>
+    <string name="color_purple">Viola</string>
+
+    <!-- Errors -->
+    <string name="error_load_image">Impossibile aprire l\'immagine: %1$s</string>
+    <string name="error_load_video">Impossibile aprire il video: %1$s</string>
+    <string name="error_analysis_failed">Analisi non riuscita: %1$s</string>
+    <string name="error_export_failed">Esportazione non riuscita: %1$s</string>
+    <string name="error_unknown">Errore sconosciuto</string>
+
+    <!-- Areas & Draw Mode -->
+    <string name="detected_areas_header">Aree</string>
+    <string name="no_areas_tracked_inline">Nessuna area. Tocca \"Rileva volti\" o + Aggiungi.</string>
+    <string name="btn_add_region">Aggiungi</string>
+    <string name="region_shape_circle">Cerchio</string>
+    <string name="region_shape_rectangle">Rettangolo</string>
+    <string name="region_shape_draw">Disegna</string>
+    <string name="btn_finish_draw">Fine</string>
+    <string name="btn_eraser">Gomma</string>
+    <string name="btn_edit_draw_brush">Modifica pennello</string>
+    <string name="btn_follow_object">Segui oggetto</string>
+    <string name="btn_follow_object_progress">Tracciamento (%1$d%%)</string>
+    <string name="follow_sample_rate">Precisione</string>
+    <string name="follow_adapt_shape_label">Adatta forma automaticamente</string>
+    <string name="follow_adapt_shape_hint">Adatta non solo la posizione, ma anche la forma. Molto lento; un intervallo minore aumenta i tempi.</string>
+    <string name="sample_rate_preset_low">Bassa</string>
+    <string name="sample_rate_preset_medium">Media</string>
+    <string name="sample_rate_preset_max">Max</string>
+    <string name="sample_rate_extended_options">Impostazioni estese</string>
+    <string name="sample_rate_summary_max">Più sicuro - tracciamento migliore, lento</string>
+    <string name="sample_rate_summary_medium">Bilanciato - buon tracciamento</string>
+    <string name="sample_rate_summary_low">Più veloce - tracciamento impreciso</string>
+    <string name="sample_rate_summary_custom">Personalizzato</string>
+    <string name="sample_frame_step_label">Intervallo tracciamento</string>
+    <string name="sample_frame_step_badge_single">Ogni fotogramma</string>
+    <string name="sample_frame_step_badge">Ogni %1$d fotogrammi</string>
+    <string name="sample_frame_step_hint">1 = più sicuro, più alto = più veloce</string>
+    <string name="draw_brush_size">Dimensione pennello</string>
+    <string name="btn_delete_region_track">Elimina area</string>
+    <string name="target_active">Attivo</string>
+    <string name="censor_regions_prompt">Seleziona un\'area in alto (o attiva Seleziona a schermo intero) per configurare la censura.</string>
+    <string name="region_track_label">Area %1$d</string>
+    <string name="value_px_badge">%1$d px</string>
+    <string name="share_clip_label">Media anonimizzato</string>
+    <string name="error_image_bitmap_unavailable">Bitmap immagine non disponibile</string>
+</resources>

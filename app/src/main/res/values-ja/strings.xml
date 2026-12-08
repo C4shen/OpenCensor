@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App & General -->
+    <string name="app_name">OpenCensor</string>
+    <string name="cancel">キャンセル</string>
+    <string name="save">保存</string>
+    <string name="done">完了</string>
+    <string name="share">共有</string>
+    <string name="undo">元に戻す</string>
+    <string name="redo">やり直す</string>
+    <string name="delete">削除</string>
+
+    <!-- Navigation & Pages -->
+    <string name="nav_back">戻る</string>
+    <string name="reset_zoom">リセット</string>
+
+    <!-- Landing & Tutorial Page -->
+    <string name="landing_tutorial_heading">使い方</string>
+    <string name="landing_step_1_title">ファイルを読み込む</string>
+    <string name="landing_step_1_desc">上の「開く」をタップして端末から画像または動画を選択します。</string>
+    <string name="landing_step_2_title">顔を検出または領域を追加</string>
+    <string name="landing_step_2_desc">「顔を検出」で自動検出するか、「+ 追加」で手動のマスク領域を追加します。</string>
+    <string name="landing_step_3_title">位置と追従を調整</string>
+    <string name="landing_step_3_desc">領域をタップして移動・拡大縮小・オブジェクト追従・キーフレーム設定を行います。</string>
+    <string name="landing_step_4_title">隠す方法を選ぶ</string>
+    <string name="landing_step_4_desc">調整後、「次へ」をタップして各領域のぼかし・マスク方法を設定します。</string>
+    <string name="landing_step_4_privacy_tip">プライバシーを最大化するには「塗りつぶし」と大きめの安全マージンをおすすめします。</string>
+    <string name="landing_step_5_title">書き出し</string>
+    <string name="landing_step_5_desc">右上の「書き出し」をタップして加工済みの画像・動画を保存します。</string>
+
+    <!-- Top Action Bar & Dropdowns -->
+    <string name="btn_load_file">開く</string>
+    <string name="btn_continue">次へ</string>
+    <string name="select_people">選択</string>
+    <string name="select_in_frame">画面内を選択 (%1$d)</string>
+    <string name="select_in_frame_empty">画面内を選択</string>
+    <string name="select_all_people">すべて選択 (%1$d)</string>
+    <string name="outlines">枠線</string>
+    <string name="deselect_all">選択解除</string>
+    <string name="detection_sensitivity">感度</string>
+    <string name="sensitivity_hint">低いほど誤検出が減少します</string>
+    <string name="detection_model_label">顔モデル</string>
+    <string name="detection_model_centerface">CenterFace</string>
+    <string name="detection_model_yunet">YuNet</string>
+    <string name="detection_model_hint">CenterFace: 小さい顔や横顔に強い · YuNet: 高速</string>
+    <string name="sample_rate">精度</string>
+    <string name="btn_export">書き出し</string>
+
+    <!-- Face Detection & Manual Keyframing -->
+    <string name="btn_recognize_faces">顔を検出</string>
+    <string name="recognize_faces_warning">以前に自動追跡された顔データはすべて削除されます。</string>
+    <string name="btn_start_recognition">開始</string>
+    <string name="btn_select_in_picture_short">画面内</string>
+    <string name="btn_select_all_short">すべて</string>
+    <string name="btn_clear_selection_short">解除</string>
+    <string name="dialog_delete_face_title">顔を削除しますか？</string>
+    <string name="dialog_delete_face_desc">選択した顔と関連するすべてのキーフレームが動画から削除されます。</string>
+    <string name="dialog_delete_region_title">領域を削除しますか？</string>
+    <string name="dialog_delete_region_desc">選択した領域と関連するすべてのキーフレームが動画から削除されます。</string>
+    <string name="keyframe_prev">前のキーフレーム</string>
+    <string name="keyframe_next">次のキーフレーム</string>
+    <string name="keyframe_set">キーフレーム設定</string>
+    <string name="keyframe_delete">キーフレーム削除</string>
+    <string name="transform_pad_hint">ドラッグで移動 • ピンチで拡大縮小 • ひねって回転</string>
+    <string name="transform_mode_rotate">回転 %1$d°</string>
+    <string name="transform_mode_width">幅を変更</string>
+    <string name="transform_mode_height">高さを変更</string>
+    <string name="transform_mode_uniform">縦横比を固定</string>
+    <string name="transform_reset_rotation">回転をリセット</string>
+    <string name="face_detection_prompt">「顔を検出」または「+ 追加」をタップ。領域を選ぶとキーフレームを編集できます。</string>
+
+    <!-- Timeline & Playback -->
+    <string name="analyzing_progress">解析中 (%1$d%%)</string>
+    <string name="exporting_progress">書き出し中 (%1$d%%)</string>
+    <string name="notification_channel_processing_desc">メディア解析と動画書き出しの進捗を表示します</string>
+    <string name="play_video">動画を再生</string>
+    <string name="pause_video">動画を一時停止</string>
+    <string name="seek_backward_1s">前のフレーム</string>
+    <string name="seek_forward_1s">次のフレーム</string>
+    <string name="fullscreen_enter">全画面</string>
+    <string name="fullscreen_exit">全画面を終了</string>
+
+    <!-- Presets Bar -->
+    <string name="presets_label">プリセット:</string>
+    <string name="save_preset">プリセット保存</string>
+    <string name="save_preset_content_desc">現在の設定をプリセットとして保存</string>
+    <string name="delete_preset">プリセット削除</string>
+    <string name="save_preset_dialog_title">プリセットを保存</string>
+    <string name="save_preset_dialog_desc">他の領域にもすぐ適用できるよう、プリセット名を入力してください。</string>
+    <string name="preset_name_hint">プリセット名</string>
+    <string name="preset_name_placeholder">例: 強めのぼかし</string>
+
+    <!-- Censor Settings Panel -->
+    <string name="censoring_status">マスキング</string>
+    <string name="target_none">なし</string>
+    <string name="mask_shape">形状</string>
+    <string name="shape_oval">楕円</string>
+    <string name="shape_box">四角</string>
+    <string name="censor_type">マスク種別</string>
+    <string name="type_blur">ぼかし</string>
+    <string name="type_mosaic">モザイク</string>
+    <string name="type_solid">塗りつぶし</string>
+    <string name="type_emoji">絵文字</string>
+    <string name="type_custom_png">画像</string>
+    <string name="blur_strength">ぼかしの強さ</string>
+    <string name="mosaic_size">モザイクサイズ</string>
+    <string name="safety_margin">安全マージン</string>
+    <string name="solid_color_fill">塗りつぶし色</string>
+    <string name="color_picker_title">カスタムカラー</string>
+    <string name="color_picker_desc">カラーピッカーを開く</string>
+    <string name="color_pipette_desc">動画から色を抽出</string>
+    <string name="pipette_active_hint">画面をタップまたは長押しして色を取得</string>
+    <string name="hex_color_label">16進カラー</string>
+    <string name="select_emoji">絵文字を選択</string>
+    <string name="custom_emoji">スタンプ / 絵文字</string>
+    <string name="active_sticker_chip">スタンプ</string>
+    <string name="custom_emoji_dialog_title">絵文字・スタンプ</string>
+    <string name="custom_emoji_hint">絵文字を入力するかキーボードのスタンプを選択してください</string>
+    <string name="custom_image_title">カスタム画像</string>
+    <string name="pick_image_from_gallery">PNG / 画像を選択</string>
+    <string name="custom_image_active">カスタム画像適用中</string>
+    <string name="remove_image">削除</string>
+    <string name="mixed_values">混在</string>
+    <string name="differing_censor_types_hint">選択中の領域でマスク種別が異なります。上のオプションで統一できます。</string>
+    <string name="confirm">OK</string>
+
+    <!-- Export Dialog -->
+    <string name="export_settings_video_title">動画を書き出し</string>
+    <string name="export_settings_image_title">画像を書き出し</string>
+    <string name="export_quality_label">品質</string>
+    <string name="export_preset_compact">軽量</string>
+    <string name="export_preset_balanced">標準</string>
+    <string name="export_preset_high">高画質</string>
+    <string name="export_advanced_options">詳細オプション</string>
+    <string name="export_video_codec_label">コーデック</string>
+    <string name="export_codec_h264">H.264</string>
+    <string name="export_codec_h265">H.265</string>
+    <string name="export_resolution_label">解像度</string>
+    <string name="export_resolution_original">元解像度</string>
+    <string name="export_resolution_4k">4K</string>
+    <string name="export_resolution_1440p">1440p</string>
+    <string name="export_resolution_1080p">1080p</string>
+    <string name="export_resolution_720p">720p</string>
+    <string name="export_resolution_2048px">2048px</string>
+    <string name="export_resolution_1080px">1080px</string>
+    <string name="export_bitrate_label">ビットレート</string>
+    <string name="export_bitrate_hint">高いほど精細になりますが容量が増えます</string>
+    <string name="export_bitrate_badge">%1$d Mbps</string>
+    <string name="export_keep_audio_label">音声を含める</string>
+    <string name="export_image_format_label">形式</string>
+    <string name="export_format_jpeg">JPEG</string>
+    <string name="export_format_png">PNG</string>
+    <string name="export_image_quality_label">圧縮品質</string>
+    <string name="export_image_quality_hint_jpeg">低いほどファイルサイズが小さくなります</string>
+    <string name="export_image_quality_hint_png">PNGは可逆圧縮です（スライダー無効）</string>
+    <string name="export_estimated_size">推定 ~%1$s</string>
+    <string name="export_image_lossless">可逆</string>
+    <string name="exporting_video_title">動画を書き出し中</string>
+    <string name="exporting_video_desc">フレームを処理しマスクを適用しています…</string>
+    <string name="exporting_image_title">画像を書き出し中</string>
+    <string name="exporting_image_desc">画像にマスクを適用しています…</string>
+    <string name="export_complete_title">書き出し完了</string>
+    <string name="export_complete_desc">選択した保存先に動画が保存されました。</string>
+    <string name="export_complete_desc_image">選択した保存先に画像が保存されました。</string>
+    <string name="share_video_title">匿名化済み動画を共有</string>
+    <string name="share_image_title">匿名化済み画像を共有</string>
+
+    <!-- Presets -->
+    <string name="preset_classic_blur">クラシックぼかし</string>
+    <string name="preset_face_mosaic">顔モザイク</string>
+    <string name="preset_blackout_box">黒塗りボックス</string>
+    <string name="preset_mask_emoji">マスク絵文字</string>
+    <string name="custom_preset_default">カスタム</string>
+
+    <!-- Solid Color Swatches -->
+    <string name="color_black">黒</string>
+    <string name="color_white">白</string>
+    <string name="color_charcoal">チャコール</string>
+    <string name="color_gray">グレー</string>
+    <string name="color_crimson">クリムゾン</string>
+    <string name="color_orange">オレンジ</string>
+    <string name="color_amber">アンバー</string>
+    <string name="color_green">グリーン</string>
+    <string name="color_blue">ロイヤルブルー</string>
+    <string name="color_purple">パープル</string>
+
+    <!-- Errors -->
+    <string name="error_load_image">画像を開けませんでした: %1$s</string>
+    <string name="error_load_video">動画を開けませんでした: %1$s</string>
+    <string name="error_analysis_failed">解析に失敗しました: %1$s</string>
+    <string name="error_export_failed">書き出しに失敗しました: %1$s</string>
+    <string name="error_unknown">不明なエラー</string>
+
+    <!-- Areas & Draw Mode -->
+    <string name="detected_areas_header">領域</string>
+    <string name="no_areas_tracked_inline">領域がありません。「顔を検出」または「+ 追加」をタップしてください。</string>
+    <string name="btn_add_region">追加</string>
+    <string name="region_shape_circle">円</string>
+    <string name="region_shape_rectangle">長方形</string>
+    <string name="region_shape_draw">手描き</string>
+    <string name="btn_finish_draw">完了</string>
+    <string name="btn_eraser">消しゴム</string>
+    <string name="btn_edit_draw_brush">ブラシ編集</string>
+    <string name="btn_follow_object">物体を追従</string>
+    <string name="btn_follow_object_progress">追従中 (%1$d%%)</string>
+    <string name="follow_sample_rate">精度</string>
+    <string name="follow_adapt_shape_label">形状を自動調整</string>
+    <string name="follow_adapt_shape_hint">位置だけでなく輪郭も追従します。非常に低速で、フレーム間隔を狭めるほど処理時間が長くなります。</string>
+    <string name="sample_rate_preset_low">低</string>
+    <string name="sample_rate_preset_medium">中</string>
+    <string name="sample_rate_preset_max">最大</string>
+    <string name="sample_rate_extended_options">詳細設定</string>
+    <string name="sample_rate_summary_max">最高精度・低速</string>
+    <string name="sample_rate_summary_medium">バランス・良好な追従</string>
+    <string name="sample_rate_summary_low">最速・精度低下</string>
+    <string name="sample_rate_summary_custom">カスタム</string>
+    <string name="sample_frame_step_label">追従間隔</string>
+    <string name="sample_frame_step_badge_single">毎フレーム</string>
+    <string name="sample_frame_step_badge">%1$d フレームごと</string>
+    <string name="sample_frame_step_hint">1 = 最も正確、数値が大きいほど高速</string>
+    <string name="draw_brush_size">ブラシサイズ</string>
+    <string name="btn_delete_region_track">領域を削除</string>
+    <string name="target_active">有効</string>
+    <string name="censor_regions_prompt">上から領域を選択（または全画面で「選択」を有効化）してマスク設定を調整します。</string>
+    <string name="region_track_label">領域 %1$d</string>
+    <string name="value_px_badge">%1$d px</string>
+    <string name="share_clip_label">匿名化済みメディア</string>
+    <string name="error_image_bitmap_unavailable">画像を取得できません</string>
+</resources>

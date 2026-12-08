@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App & General -->
+    <string name="app_name">OpenCensor</string>
+    <string name="cancel">取消</string>
+    <string name="save">保存</string>
+    <string name="done">完成</string>
+    <string name="share">分享</string>
+    <string name="undo">撤销</string>
+    <string name="redo">重做</string>
+    <string name="delete">删除</string>
+
+    <!-- Navigation & Pages -->
+    <string name="nav_back">返回</string>
+    <string name="reset_zoom">重置</string>
+
+    <!-- Landing & Tutorial Page -->
+    <string name="landing_tutorial_heading">使用说明</string>
+    <string name="landing_step_1_title">加载文件</string>
+    <string name="landing_step_1_desc">点击上方“打开”按钮从设备选择图片或视频。</string>
+    <string name="landing_step_2_title">检测或添加区域</string>
+    <string name="landing_step_2_desc">选择“检测人脸”自动识别，或点击“+ 添加”手动创建遮挡区域。</string>
+    <string name="landing_step_3_title">调整区域位置</string>
+    <string name="landing_step_3_desc">点击任意区域可移动、缩放、追踪物体或编辑关键帧。</string>
+    <string name="landing_step_4_title">选择遮挡样式</string>
+    <string name="landing_step_4_desc">完成后点击“继续”，为各个区域设置遮挡方式。</string>
+    <string name="landing_step_4_privacy_tip">如需最高隐私保护，请选择“纯色”并适当增大安全边距。</string>
+    <string name="landing_step_5_title">导出</string>
+    <string name="landing_step_5_desc">点击右上角“导出”即可保存处理后的图片或视频。</string>
+
+    <!-- Top Action Bar & Dropdowns -->
+    <string name="btn_load_file">打开</string>
+    <string name="btn_continue">继续</string>
+    <string name="select_people">选择</string>
+    <string name="select_in_frame">选中当前画面 (%1$d)</string>
+    <string name="select_in_frame_empty">选中当前画面</string>
+    <string name="select_all_people">全选 (%1$d)</string>
+    <string name="outlines">边框</string>
+    <string name="deselect_all">取消全选</string>
+    <string name="detection_sensitivity">灵敏度</string>
+    <string name="sensitivity_hint">数值越低，误检越少</string>
+    <string name="detection_model_label">人脸模型</string>
+    <string name="detection_model_centerface">CenterFace</string>
+    <string name="detection_model_yunet">YuNet</string>
+    <string name="detection_model_hint">CenterFace：小脸与侧脸召回率高 · YuNet：速度更快</string>
+    <string name="sample_rate">精度</string>
+    <string name="btn_export">导出</string>
+
+    <!-- Face Detection & Manual Keyframing -->
+    <string name="btn_recognize_faces">检测人脸</string>
+    <string name="recognize_faces_warning">此前自动追踪的所有人脸数据将被清除。</string>
+    <string name="btn_start_recognition">开始</string>
+    <string name="btn_select_in_picture_short">当前帧</string>
+    <string name="btn_select_all_short">全选</string>
+    <string name="btn_clear_selection_short">清空</string>
+    <string name="dialog_delete_face_title">删除此人脸？</string>
+    <string name="dialog_delete_face_desc">这将从视频中移除所选人脸及其所有追踪关键帧。</string>
+    <string name="dialog_delete_region_title">删除此区域？</string>
+    <string name="dialog_delete_region_desc">这将从视频中移除所选区域及其所有追踪关键帧。</string>
+    <string name="keyframe_prev">上一个关键帧</string>
+    <string name="keyframe_next">下一个关键帧</string>
+    <string name="keyframe_set">添加关键帧</string>
+    <string name="keyframe_delete">删除关键帧</string>
+    <string name="transform_pad_hint">拖动移动 • 双指缩放 • 双指旋转</string>
+    <string name="transform_mode_rotate">旋转 %1$d°</string>
+    <string name="transform_mode_width">调整宽度</string>
+    <string name="transform_mode_height">调整高度</string>
+    <string name="transform_mode_uniform">等比缩放</string>
+    <string name="transform_reset_rotation">重置旋转</string>
+    <string name="face_detection_prompt">点击“检测人脸”自动识别，或点击“+ 添加”新建区域；点击区域可编辑关键帧。</string>
+
+    <!-- Timeline & Playback -->
+    <string name="analyzing_progress">分析中 (%1$d%%)</string>
+    <string name="exporting_progress">正在导出 (%1$d%%)</string>
+    <string name="notification_channel_processing_desc">在分析媒体或导出视频时显示进度</string>
+    <string name="play_video">播放视频</string>
+    <string name="pause_video">暂停视频</string>
+    <string name="seek_backward_1s">上一帧</string>
+    <string name="seek_forward_1s">下一帧</string>
+    <string name="fullscreen_enter">全屏</string>
+    <string name="fullscreen_exit">退出全屏</string>
+
+    <!-- Presets Bar -->
+    <string name="presets_label">预设：</string>
+    <string name="save_preset">保存预设</string>
+    <string name="save_preset_content_desc">将当前设置保存为预设</string>
+    <string name="delete_preset">删除预设</string>
+    <string name="save_preset_dialog_title">保存预设</string>
+    <string name="save_preset_dialog_desc">输入名称以便快速将该遮挡配置应用到任意区域。</string>
+    <string name="preset_name_hint">预设名称</string>
+    <string name="preset_name_placeholder">例如：强力人群模糊</string>
+
+    <!-- Censor Settings Panel -->
+    <string name="censoring_status">遮挡</string>
+    <string name="target_none">无</string>
+    <string name="mask_shape">遮罩形状</string>
+    <string name="shape_oval">椭圆</string>
+    <string name="shape_box">矩形</string>
+    <string name="censor_type">遮挡类型</string>
+    <string name="type_blur">模糊</string>
+    <string name="type_mosaic">马赛克</string>
+    <string name="type_solid">纯色</string>
+    <string name="type_emoji">表情</string>
+    <string name="type_custom_png">图片</string>
+    <string name="blur_strength">模糊强度</string>
+    <string name="mosaic_size">马赛克大小</string>
+    <string name="safety_margin">安全边距</string>
+    <string name="solid_color_fill">纯色填充</string>
+    <string name="color_picker_title">自定义颜色</string>
+    <string name="color_picker_desc">打开颜色选择器</string>
+    <string name="color_pipette_desc">从画面吸取颜色</string>
+    <string name="pipette_active_hint">点击或长按画面以吸取颜色</string>
+    <string name="hex_color_label">十六进制色值</string>
+    <string name="select_emoji">选择表情</string>
+    <string name="custom_emoji">贴纸 / 表情</string>
+    <string name="active_sticker_chip">贴纸</string>
+    <string name="custom_emoji_dialog_title">表情或贴纸</string>
+    <string name="custom_emoji_hint">输入表情符号或从输入法选择贴纸</string>
+    <string name="custom_image_title">自定义图片</string>
+    <string name="pick_image_from_gallery">选择 PNG / 图片</string>
+    <string name="custom_image_active">已启用自定义图片</string>
+    <string name="remove_image">移除</string>
+    <string name="mixed_values">混合值</string>
+    <string name="differing_censor_types_hint">所选区域使用了不同的遮挡类型，可在上方统一选择一种样式。</string>
+    <string name="confirm">确定</string>
+
+    <!-- Export Dialog -->
+    <string name="export_settings_video_title">导出视频</string>
+    <string name="export_settings_image_title">导出图片</string>
+    <string name="export_quality_label">画质</string>
+    <string name="export_preset_compact">紧凑</string>
+    <string name="export_preset_balanced">均衡</string>
+    <string name="export_preset_high">高清</string>
+    <string name="export_advanced_options">高级选项</string>
+    <string name="export_video_codec_label">编码</string>
+    <string name="export_codec_h264">H.264</string>
+    <string name="export_codec_h265">H.265</string>
+    <string name="export_resolution_label">分辨率</string>
+    <string name="export_resolution_original">原始</string>
+    <string name="export_resolution_4k">4K</string>
+    <string name="export_resolution_1440p">1440p</string>
+    <string name="export_resolution_1080p">1080p</string>
+    <string name="export_resolution_720p">720p</string>
+    <string name="export_resolution_2048px">2048px</string>
+    <string name="export_resolution_1080px">1080px</string>
+    <string name="export_bitrate_label">视频码率</string>
+    <string name="export_bitrate_hint">更高码率可提升画质，但文件更大</string>
+    <string name="export_bitrate_badge">%1$d Mbps</string>
+    <string name="export_keep_audio_label">保留音频</string>
+    <string name="export_image_format_label">格式</string>
+    <string name="export_format_jpeg">JPEG</string>
+    <string name="export_format_png">PNG</string>
+    <string name="export_image_quality_label">压缩质量</string>
+    <string name="export_image_quality_hint_jpeg">质量越低，文件越小</string>
+    <string name="export_image_quality_hint_png">PNG 为无损格式（压缩滑块无效）</string>
+    <string name="export_estimated_size">预计 ~%1$s</string>
+    <string name="export_image_lossless">无损</string>
+    <string name="exporting_video_title">正在导出视频</string>
+    <string name="exporting_video_desc">正在处理视频帧并应用遮挡滤镜…</string>
+    <string name="exporting_image_title">正在导出图片</string>
+    <string name="exporting_image_desc">正在对图片应用遮挡滤镜…</string>
+    <string name="export_complete_title">导出完成</string>
+    <string name="export_complete_desc">视频已成功保存至所选目录。</string>
+    <string name="export_complete_desc_image">图片已成功保存至所选目录。</string>
+    <string name="share_video_title">分享匿名视频</string>
+    <string name="share_image_title">分享匿名图片</string>
+
+    <!-- Presets -->
+    <string name="preset_classic_blur">经典模糊</string>
+    <string name="preset_face_mosaic">人脸像素化</string>
+    <string name="preset_blackout_box">纯黑遮挡框</string>
+    <string name="preset_mask_emoji">口罩表情</string>
+    <string name="custom_preset_default">自定义预设</string>
+
+    <!-- Solid Color Swatches -->
+    <string name="color_black">黑色</string>
+    <string name="color_white">白色</string>
+    <string name="color_charcoal">炭灰</string>
+    <string name="color_gray">灰色</string>
+    <string name="color_crimson">深红</string>
+    <string name="color_orange">橙色</string>
+    <string name="color_amber">琥珀</string>
+    <string name="color_green">绿色</string>
+    <string name="color_blue">宝蓝</string>
+    <string name="color_purple">紫色</string>
+
+    <!-- Errors -->
+    <string name="error_load_image">无法打开图片：%1$s</string>
+    <string name="error_load_video">无法打开视频：%1$s</string>
+    <string name="error_analysis_failed">分析失败：%1$s</string>
+    <string name="error_export_failed">导出失败：%1$s</string>
+    <string name="error_unknown">未知错误</string>
+
+    <!-- Areas & Draw Mode -->
+    <string name="detected_areas_header">区域</string>
+    <string name="no_areas_tracked_inline">暂无区域。点击“检测人脸”或“+ 添加”。</string>
+    <string name="btn_add_region">添加</string>
+    <string name="region_shape_circle">圆形</string>
+    <string name="region_shape_rectangle">矩形</string>
+    <string name="region_shape_draw">绘制</string>
+    <string name="btn_finish_draw">完成</string>
+    <string name="btn_eraser">橡皮</string>
+    <string name="btn_edit_draw_brush">编辑画笔</string>
+    <string name="btn_follow_object">追踪物体</string>
+    <string name="btn_follow_object_progress">追踪中 (%1$d%%)</string>
+    <string name="follow_sample_rate">精度</string>
+    <string name="follow_adapt_shape_label">自动适应形状</string>
+    <string name="follow_adapt_shape_hint">同时适应位置和轮廓形状。速度较慢；帧间隔越小耗时越长。</string>
+    <string name="sample_rate_preset_low">低</string>
+    <string name="sample_rate_preset_medium">中</string>
+    <string name="sample_rate_preset_max">最高</string>
+    <string name="sample_rate_extended_options">高级设置</string>
+    <string name="sample_rate_summary_max">最精准但较慢</string>
+    <string name="sample_rate_summary_medium">均衡 · 良好追踪</string>
+    <string name="sample_rate_summary_low">最快 · 精度较低</string>
+    <string name="sample_rate_summary_custom">自定义</string>
+    <string name="sample_frame_step_label">追踪间隔</string>
+    <string name="sample_frame_step_badge_single">逐帧</string>
+    <string name="sample_frame_step_badge">每 %1$d 帧</string>
+    <string name="sample_frame_step_hint">1 = 最稳妥，数值越大越快</string>
+    <string name="draw_brush_size">画笔大小</string>
+    <string name="btn_delete_region_track">删除区域</string>
+    <string name="target_active">已启用</string>
+    <string name="censor_regions_prompt">在上方选择一个区域（或在全屏中启用“选择”）以设置遮挡方式。</string>
+    <string name="region_track_label">区域 %1$d</string>
+    <string name="value_px_badge">%1$d px</string>
+    <string name="share_clip_label">匿名媒体</string>
+    <string name="error_image_bitmap_unavailable">无法获取图片</string>
+</resources>
