@@ -60,6 +60,14 @@ let package = Package(
         .testTarget(
             name: "OpenCensorPersistenceTests",
             dependencies: ["OpenCensorPersistence", "OpenCensorCore"]
+        ),
+        .testTarget(
+            name: "OpenCensorVisionTests",
+            dependencies: ["OpenCensorVision", "OpenCensorCore"]
+        ),
+        .testTarget(
+            name: "OpenCensorMediaTests",
+            dependencies: ["OpenCensorMedia", "OpenCensorRendering", "OpenCensorCore"]
         )
     ]
 )

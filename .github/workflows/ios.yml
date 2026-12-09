@@ -26,7 +26,7 @@ jobs:
       contents: write
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Install XcodeGen
         run: brew install xcodegen
@@ -83,7 +83,7 @@ jobs:
           shasum -a 256 OpenCensor-ios-unsigned.ipa > OpenCensor-ios-unsigned.ipa.sha256
 
       - name: Upload IPA build artifacts
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: OpenCensor-ios-unsigned-ipa
           path: |
