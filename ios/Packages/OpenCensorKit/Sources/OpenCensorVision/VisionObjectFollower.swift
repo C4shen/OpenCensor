@@ -20,7 +20,7 @@ public protocol ObjectFollower: Sendable {
     func track(
         asset: AVAsset,
         anchorTimestampMs: Int64,
-        anchorBounds: NormalizedRect,
+        anchorBounds: OpenCensorCore.NormalizedRect,
         options: FollowOptions,
         onProgress: @Sendable (Float) -> Void
     ) async throws -> [PersonFrameDetection]
@@ -33,7 +33,7 @@ public actor VisionObjectFollower: ObjectFollower {
     public func track(
         asset: AVAsset,
         anchorTimestampMs: Int64,
-        anchorBounds: NormalizedRect,
+        anchorBounds: OpenCensorCore.NormalizedRect,
         options: FollowOptions = FollowOptions(),
         onProgress: @Sendable (Float) -> Void = { _ in }
     ) async throws -> [PersonFrameDetection] {
@@ -100,7 +100,7 @@ public actor VisionObjectFollower: ObjectFollower {
         videoTrack: AVAssetTrack,
         orientation: CGImagePropertyOrientation,
         anchorTimestampMs: Int64,
-        anchorBounds: NormalizedRect,
+        anchorBounds: OpenCensorCore.NormalizedRect,
         options: FollowOptions,
         progressMapper: @Sendable (Float) -> Void
     ) async throws -> [PersonFrameDetection] {
@@ -167,7 +167,7 @@ public actor VisionObjectFollower: ObjectFollower {
         rangeStartMs: Int64,
         rangeEndMs: Int64,
         reverse: Bool,
-        anchorBounds: NormalizedRect,
+        anchorBounds: OpenCensorCore.NormalizedRect,
         options: FollowOptions,
         progressMapper: @Sendable (Float) -> Void
     ) async throws -> [PersonFrameDetection] {
@@ -281,7 +281,7 @@ public actor VisionObjectFollower: ObjectFollower {
         sequenceHandler: VNSequenceRequestHandler,
         adaptShape: Bool,
         stepIndex: Int
-    ) throws -> (observation: VNDetectedObjectObservation, rect: NormalizedRect)? {
+    ) throws -> (observation: VNDetectedObjectObservation, rect: OpenCensorCore.NormalizedRect)? {
         let request = VNTrackObjectRequest(detectedObjectObservation: observation)
         request.trackingLevel = .accurate
         do {
@@ -340,7 +340,7 @@ public actor VisionObjectFollower: ObjectFollower {
         return currentBox
     }
 
-    public static func visionRect(from norm: NormalizedRect) -> CGRect {
+    public static func visionRect(from norm: OpenCensorCore.NormalizedRect) -> CGRect {
         CGRect(
             x: CGFloat(norm.left),
             y: CGFloat(1 - norm.bottom),
@@ -349,8 +349,8 @@ public actor VisionObjectFollower: ObjectFollower {
         )
     }
 
-    public static func normalizedRect(from visionRect: CGRect, rotationDegrees: Float) -> NormalizedRect {
-        NormalizedRect(
+    public static func normalizedRect(from visionRect: CGRect, rotationDegrees: Float) -> OpenCensorCore.NormalizedRect {
+        OpenCensorCore.NormalizedRect(
             left: Float(visionRect.minX),
             top: Float(1 - visionRect.maxY),
             right: Float(visionRect.maxX),

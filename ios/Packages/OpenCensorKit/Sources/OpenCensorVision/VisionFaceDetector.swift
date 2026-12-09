@@ -34,12 +34,12 @@ public struct VisionFaceDetector: FaceDetector {
             let box = obs.boundingBox
             guard box.width > 0.002, box.height > 0.002 else { return nil }
             let rollDeg = obs.roll.map { Float($0.doubleValue * 180.0 / .pi) } ?? 0
-            let norm = NormalizedRect(
+            let norm = OpenCensorCore.NormalizedRect(
                 left: Float(box.minX),
                 top: Float(1 - box.maxY),
                 right: Float(box.maxX),
                 bottom: Float(1 - box.minY),
-                rotationDegrees: NormalizedRect.normalizeRotationDegrees(rollDeg)
+                rotationDegrees: OpenCensorCore.NormalizedRect.normalizeRotationDegrees(rollDeg)
             ).clamped()
             return RawFaceDetection(bounds: norm, confidence: obs.confidence)
         }

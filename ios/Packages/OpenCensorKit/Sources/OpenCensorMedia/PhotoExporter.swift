@@ -1,5 +1,6 @@
 import CoreImage
 import Foundation
+import ImageIO
 import OpenCensorCore
 import OpenCensorRendering
 import UIKit
@@ -44,7 +45,7 @@ public struct PhotoExporter: Sendable {
             guard let data = pipeline.context.jpegRepresentation(
                 of: rendered,
                 colorSpace: colorSpace,
-                options: [kCGImageDestinationLossyCompressionQuality as CIImageRepresentationOption: quality]
+                options: [CIImageRepresentationOption(rawValue: kCGImageDestinationLossyCompressionQuality as String): quality]
             ) else {
                 throw CocoaError(.fileWriteUnknown)
             }
