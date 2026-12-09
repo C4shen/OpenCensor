@@ -13,6 +13,20 @@ public enum MaskShape: String, Sendable, Equatable, Codable, CaseIterable {
     case rectangle = "RECTANGLE"
 }
 
+public struct RGBAComponents: Sendable, Equatable, Hashable {
+    public var r: Double
+    public var g: Double
+    public var b: Double
+    public var a: Double
+
+    public init(r: Double, g: Double, b: Double, a: Double = 1.0) {
+        self.r = r
+        self.g = g
+        self.b = b
+        self.a = a
+    }
+}
+
 /// Per-track or preset anonymization styling configuration.
 public struct CensorConfig: Sendable, Equatable, Codable, Hashable {
     public var isCensored: Bool
@@ -24,6 +38,24 @@ public struct CensorConfig: Sendable, Equatable, Codable, Hashable {
     public var safetyMargin: Float
     public var emojiChar: String
     public var customImageUri: String?
+
+    public var rgbaComponents: RGBAComponents {
+        let bits = UInt32(bitPattern: solidColorArgb)
+        return RGBAComponents(
+            r: Double((bits >> 16) & 0xFF) / 255.0,
+            g: Double((bits >> 8) & 0xFF) / 255.0,
+            b: Double(bits & 0xFF) / 255.0,
+            a: Double((bits >> 24) & 0xFF) / 255.0
+        )
+    }
+
+    public static func argb(r: Double, g: Double, b: Double, a: Double = 1.0) -> Int32 {
+        func byte(_ v: Double) -> UInt32 {
+            UInt32(min(max((v * 255.0).rounded(), 0), 255))
+        }
+        let packed = (byte(a) << 24) | (byte(r) << 16) | (byte(g) << 8) | byte(b)
+        return Int32(bitPattern: packed)
+    }
 
     public init(
         isCensored: Bool = false,
