@@ -59,7 +59,7 @@ public final class PlaybackController {
         let playerItem = AVPlayerItem(asset: asset)
         let lock = tracksLock
         let renderPipeline = pipeline
-        let composition = try await AVMutableVideoComposition.videoComposition(
+        let composition = try await AVVideoComposition.videoComposition(
             with: asset,
             applyingCIFiltersWithHandler: { request in
                 let tsMs = max(0, Int64((request.compositionTime.seconds * 1000).rounded()))

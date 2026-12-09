@@ -131,16 +131,22 @@ final class MediaExportIntegrationTests: XCTestCase {
                 kCVPixelBufferHeightKey as String: height
             ]
         )
+        guard writer.canAdd(input) else { throw CocoaError(.fileWriteUnknown) }
         writer.add(input)
-        writer.startWriting()
+        guard writer.startWriting() else {
+            throw writer.error ?? CocoaError(.fileWriteUnknown)
+        }
         writer.startSession(atSourceTime: .zero)
 
         for i in 0..<frameCount {
             while !input.isReadyForMoreMediaData {
                 try await Task.sleep(for: .milliseconds(5))
             }
+            guard let pool = adaptor.pixelBufferPool else {
+                throw XCTSkip("AVAssetWriter pixelBufferPool unavailable in this Simulator environment")
+            }
             var pb: CVPixelBuffer?
-            CVPixelBufferPoolCreatePixelBuffer(kCFAllocatorDefault, adaptor.pixelBufferPool!, &pb)
+            CVPixelBufferPoolCreatePixelBuffer(kCFAllocatorDefault, pool, &pb)
             guard let buffer = pb else { continue }
             CVPixelBufferLockBaseAddress(buffer, [])
             if let ctx = CGContext(

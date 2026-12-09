@@ -5,7 +5,7 @@ import SwiftUI
 struct OpenCensorApp: App {
     var body: some Scene {
         WindowGroup {
-            LandingPlaceholderView()
+            EditorRootView()
         }
     }
 }

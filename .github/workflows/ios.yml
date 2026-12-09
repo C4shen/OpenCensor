@@ -54,10 +54,19 @@ jobs:
           print(candidates[0][1])
           ")
           echo "Testing on simulator UUID: $SIM_ID"
+          set +e
           xcodebuild test \
             -scheme OpenCensorKit \
             -destination "platform=iOS Simulator,id=$SIM_ID" \
-            CODE_SIGNING_ALLOWED=NO
+            CODE_SIGNING_ALLOWED=NO 2>&1 | tee test.log
+          STATUS=${PIPESTATUS[0]}
+          set -e
+          if [ "$STATUS" -ne 0 ]; then
+            grep -E "error:|fatal error:|Test Case .* failed|XCTAssert" test.log | tail -n 30 | while IFS= read -r line; do
+              echo "::error::$line"
+            done
+            exit "$STATUS"
+          fi
 
       - name: Build unsigned Release app (arm64 iphoneos)
         working-directory: ios

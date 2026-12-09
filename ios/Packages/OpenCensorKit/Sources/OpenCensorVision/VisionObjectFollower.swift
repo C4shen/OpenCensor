@@ -284,7 +284,13 @@ public actor VisionObjectFollower: ObjectFollower {
     ) throws -> (observation: VNDetectedObjectObservation, rect: NormalizedRect)? {
         let request = VNTrackObjectRequest(detectedObjectObservation: observation)
         request.trackingLevel = .accurate
-        try sequenceHandler.perform([request], on: pixelBuffer, orientation: orientation)
+        do {
+            try sequenceHandler.perform([request], on: pixelBuffer, orientation: orientation)
+        } catch is CancellationError {
+            throw CancellationError()
+        } catch {
+            return nil
+        }
 
         guard let tracked = request.results?.first as? VNDetectedObjectObservation,
               tracked.confidence >= 0.25 else {
