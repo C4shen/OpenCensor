@@ -47,3 +47,119 @@ public struct CensorConfig: Sendable, Equatable, Codable, Hashable {
         self.customImageUri = customImageUri
     }
 }
+
+public struct FacePresetDefaults: Sendable, Equatable, Codable, Hashable {
+    public var maskShape: MaskShape
+    public var safetyMargin: Float
+
+    public init(maskShape: MaskShape = .ellipse, safetyMargin: Float = 0.30) {
+        self.maskShape = maskShape
+        self.safetyMargin = safetyMargin
+    }
+}
+
+public struct CensorPreset: Sendable, Equatable, Codable, Identifiable, Hashable {
+    public var id: String
+    public var name: String
+    public var config: CensorConfig
+    public var isBuiltIn: Bool
+    public var faceDefaults: FacePresetDefaults?
+
+    public init(
+        id: String,
+        name: String,
+        config: CensorConfig,
+        isBuiltIn: Bool = false,
+        faceDefaults: FacePresetDefaults? = nil
+    ) {
+        self.id = id
+        self.name = name
+        self.config = config
+        self.isBuiltIn = isBuiltIn
+        self.faceDefaults = faceDefaults
+    }
+
+    /// Applies visual censor style and applies face geometry defaults only when `track.capabilities.supportsMaskShape` is true.
+    public func applied(to track: PersonTrack, currentConfig: CensorConfig) -> CensorConfig {
+        var styled = currentConfig
+        styled.isCensored = true
+        styled.censorType = config.censorType
+        styled.blurStrength = config.blurStrength
+        styled.mosaicSize = config.mosaicSize
+        styled.solidColorArgb = config.solidColorArgb
+        styled.emojiChar = config.emojiChar
+        styled.customImageUri = config.customImageUri
+
+        let resolvedFace = faceDefaults ?? FacePresetDefaults(
+            maskShape: config.maskShape,
+            safetyMargin: config.safetyMargin
+        )
+
+        if !track.capabilities.supportsMaskShape {
+            styled.maskShape = currentConfig.maskShape
+            styled.safetyMargin = track.capabilities.usesUniformMargin
+                ? currentConfig.safetyMargin
+                : resolvedFace.safetyMargin
+            return styled
+        }
+
+        styled.maskShape = resolvedFace.maskShape
+        styled.safetyMargin = resolvedFace.safetyMargin
+        return styled
+    }
+
+    public static let builtInPresets: [CensorPreset] = [
+        CensorPreset(
+            id: "builtin_default_blur",
+            name: "OpenCensor Classic Blur",
+            config: CensorConfig(
+                isCensored: true,
+                censorType: .blur,
+                maskShape: .ellipse,
+                blurStrength: 28,
+                safetyMargin: 0.30
+            ),
+            isBuiltIn: true,
+            faceDefaults: FacePresetDefaults(maskShape: .ellipse, safetyMargin: 0.30)
+        ),
+        CensorPreset(
+            id: "builtin_face_mosaic",
+            name: "Face Pixelate",
+            config: CensorConfig(
+                isCensored: true,
+                censorType: .mosaic,
+                maskShape: .ellipse,
+                mosaicSize: 18,
+                safetyMargin: 0.35
+            ),
+            isBuiltIn: true,
+            faceDefaults: FacePresetDefaults(maskShape: .ellipse, safetyMargin: 0.35)
+        ),
+        CensorPreset(
+            id: "builtin_black_box",
+            name: "Solid Blackout Box",
+            config: CensorConfig(
+                isCensored: true,
+                censorType: .solidColor,
+                maskShape: .rectangle,
+                solidColorArgb: Int32(bitPattern: 0xFF000000),
+                safetyMargin: 0.25
+            ),
+            isBuiltIn: true,
+            faceDefaults: FacePresetDefaults(maskShape: .rectangle, safetyMargin: 0.25)
+        ),
+        CensorPreset(
+            id: "builtin_mask_emoji",
+            name: "Mask Emoji",
+            config: CensorConfig(
+                isCensored: true,
+                censorType: .emoji,
+                maskShape: .ellipse,
+                safetyMargin: 0.20,
+                emojiChar: "😷"
+            ),
+            isBuiltIn: true,
+            faceDefaults: FacePresetDefaults(maskShape: .ellipse, safetyMargin: 0.20)
+        )
+    ]
+}
