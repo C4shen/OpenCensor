@@ -20,3 +20,12 @@ releases/
 *.jks
 *.keystore
 keystore.properties
+
+# iOS / XcodeGen / SwiftPM
+ios/*.xcodeproj/
+ios/build/
+ios/dist/
+ios/.build/
+ios/Packages/**/.build/
+ios/Packages/**/.swiftpm/
+*.ipa

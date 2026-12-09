@@ -1,0 +1,101 @@
+name: iOS Build & Test
+
+on:
+  push:
+    branches: [ main, master, create-iphone-version ]
+    paths:
+      - 'ios/**'
+      - '.github/workflows/ios.yml'
+  pull_request:
+    branches: [ main, master ]
+    paths:
+      - 'ios/**'
+      - '.github/workflows/ios.yml'
+  workflow_dispatch:
+  release:
+    types: [ published ]
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build-ipa:
+    runs-on: macos-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install XcodeGen
+        run: brew install xcodegen
+
+      - name: Generate Xcode project
+        working-directory: ios
+        run: xcodegen generate
+
+      - name: Run OpenCensorKit unit tests on iPhone Simulator
+        working-directory: ios/Packages/OpenCensorKit
+        run: |
+          SIM_ID=$(xcrun simctl list devices available iPhone -j | python3 -c "
+          import json, sys
+          data = json.load(sys.stdin)
+          candidates = [
+              (runtime, d['udid'], d['name'])
+              for runtime, devs in data.get('devices', {}).items()
+              if 'iOS-' in runtime
+              for d in devs
+              if d.get('isAvailable') and 'iPhone' in d.get('name', '')
+          ]
+          candidates.sort(key=lambda item: item[0], reverse=True)
+          if not candidates:
+              sys.exit('No available iOS Simulator found')
+          print(candidates[0][1])
+          ")
+          echo "Testing on simulator UUID: $SIM_ID"
+          xcodebuild test \
+            -scheme OpenCensorKit \
+            -destination "platform=iOS Simulator,id=$SIM_ID" \
+            CODE_SIGNING_ALLOWED=NO
+
+      - name: Build unsigned Release app (arm64 iphoneos)
+        working-directory: ios
+        run: |
+          xcodebuild clean build \
+            -project OpenCensor.xcodeproj \
+            -scheme OpenCensor \
+            -configuration Release \
+            -sdk iphoneos \
+            -arch arm64 \
+            -derivedDataPath build \
+            CODE_SIGN_IDENTITY="" \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGNING_ALLOWED=NO
+
+      - name: Package unsigned IPA and checksum
+        working-directory: ios
+        run: |
+          mkdir -p dist/Payload
+          cp -R build/Build/Products/Release-iphoneos/OpenCensor.app dist/Payload/
+          cd dist
+          zip -r -y OpenCensor-ios-unsigned.ipa Payload
+          shasum -a 256 OpenCensor-ios-unsigned.ipa > OpenCensor-ios-unsigned.ipa.sha256
+
+      - name: Upload IPA build artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: OpenCensor-ios-unsigned-ipa
+          path: |
+            ios/dist/OpenCensor-ios-unsigned.ipa
+            ios/dist/OpenCensor-ios-unsigned.ipa.sha256
+
+      - name: Attach IPA to GitHub Release
+        if: github.event_name == 'release'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release upload "${{ github.ref_name }}" \
+            ios/dist/OpenCensor-ios-unsigned.ipa \
+            ios/dist/OpenCensor-ios-unsigned.ipa.sha256 \
+            --clobber
