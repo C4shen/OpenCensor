@@ -1,4 +1,6 @@
+import CoreGraphics
 import CoreImage
+import Foundation
 import Metal
 import OpenCensorCore
 

@@ -60,7 +60,7 @@ public actor DraftStore {
         self.store = JsonFileStore(fileURL: dir.appendingPathComponent("active_draft.json"))
     }
 
-    public var fileURL: URL {
+    public nonisolated var fileURL: URL {
         store.fileURL
     }
 

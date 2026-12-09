@@ -4,6 +4,7 @@ import OpenCensorPersistence
 import OpenCensorVision
 import PhotosUI
 import SwiftUI
+import UIKit
 
 /// Liquid Glass landing screen used to launch photo/video selection cleanly on iOS 17+.
 public struct LandingPlaceholderView: View {
